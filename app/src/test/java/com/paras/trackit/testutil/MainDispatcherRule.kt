@@ -2,7 +2,6 @@ package com.paras.trackit.testutil
 
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
-import kotlinx.coroutines.delay
 import kotlinx.coroutines.test.TestDispatcher
 import kotlinx.coroutines.test.UnconfinedTestDispatcher
 import kotlinx.coroutines.test.resetMain
@@ -37,7 +36,7 @@ suspend fun <T> assertEventually(
         } catch (e: Throwable) {
             lastException = e
             yield()
-            delay(pollIntervalMs)
+            Thread.sleep(pollIntervalMs)
         }
     }
     throw lastException ?: AssertionError("Condition not met within $timeoutMs ms")

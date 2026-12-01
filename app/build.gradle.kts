@@ -40,7 +40,9 @@ val requiredReleaseKeys = listOf(
 fun isPlaceholderSecret(value: String): Boolean {
     if (value.isBlank()) return true
     val lower = value.lowercase()
-    return lower == "default_key" || lower.contains("your-") || lower.contains("your_")
+    return lower == "default_key" || lower.contains("your-") || lower.contains("your_") || lower.contains(
+        "example.com"
+    ) || lower.contains("localhost")
 }
 
 
@@ -66,22 +68,30 @@ android {
         versionName = versionNameVal
         manifestPlaceholders["appName"] = "TrackIt"
 
-        buildConfigField("String", "BASE_URL", "\"${getSecret("BASE_URL", "default_key")}\"")
-        buildConfigField("String", "WEBSITE_URL", "\"${getSecret("WEBSITE_URL", "default_key")}\"")
+        buildConfigField(
+            "String",
+            "BASE_URL",
+            "\"${getSecret("BASE_URL", "https://example.com/")}\""
+        )
+        buildConfigField(
+            "String",
+            "WEBSITE_URL",
+            "\"${getSecret("WEBSITE_URL", "https://example.com/")}\""
+        )
         buildConfigField(
             "String",
             "TERM_CONDITION_URL",
-            "\"${getSecret("TERM_CONDITION_URL", "default_key")}\""
+            "\"${getSecret("TERM_CONDITION_URL", "https://example.com/")}\""
         )
         buildConfigField(
             "String",
             "POLICIES_URL",
-            "\"${getSecret("POLICIES_URL", "default_key")}\""
+            "\"${getSecret("POLICIES_URL", "https://example.com/")}\""
         )
         buildConfigField(
             "String",
             "SHARED_PREF_NAME",
-            "\"${getSecret("SHARED_PREF_NAME", "default_key")}\""
+            "\"${getSecret("SHARED_PREF_NAME", "trackit_pref")}\""
         )
         buildConfigField(
             "String",
