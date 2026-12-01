@@ -1,0 +1,42 @@
+package com.paras.trackit.presentation.navigation
+
+import com.paras.trackit.core.util.EMPTY
+import com.paras.trackit.core.util.RoutePath
+
+sealed class Route(val route: String, val name: String = EMPTY) {
+    object None : Route(RoutePath.NONE_PATH)
+    object Splash : Route(RoutePath.SPLASH_PATH)
+    object Login : Route(RoutePath.LOGIN_PATH)
+    object ForgotPassword : Route(RoutePath.FORGOT_PASSWORD_PATH)
+    object Onboarding : Route(RoutePath.ONBOARDING_PATH)
+    object Register : Route(RoutePath.REGISTER_PATH)
+    object Home : Route(RoutePath.HOME_PATH, "Home")
+    object DASHBOARD : Route(RoutePath.DASHBOARD_PATH, "Dashboard")
+    object Insight : Route(RoutePath.INSIGHT_PATH, "Insight")
+    object Profile : Route(RoutePath.PROFILE_PATH)
+    object AddTransaction : Route(RoutePath.ADD_TRANSACTION_PATH)
+    object EditTransaction : Route(RoutePath.EDIT_TRANSACTION_PATH)
+    object TransactionList : Route(RoutePath.TRANSACTION_LIST_PATH, "Transactions")
+    object TransactionDetail : Route(RoutePath.TRANSACTION_DETAIL_PATH)
+    object CreateCategory : Route(RoutePath.CREATE_CATEGORY_PATH)
+    object EditCategory : Route(RoutePath.CATEGORY_EDIT_PATH)
+    object CategoryList : Route(RoutePath.CATEGORY_LIST_PATH)
+    object CategoryDetails : Route(RoutePath.CATEGORY_DETAILS_PATH)
+    object PaymentMethodList : Route(RoutePath.PAYMENT_METHOD_LIST_PATH)
+    object PaymentMethodDetail : Route(RoutePath.PAYMENT_METHOD_DETAIL)
+    object CreatePaymentMethod : Route(RoutePath.ADD_PAYMENT_METHOD)
+    object UpdatePaymentMethod : Route(RoutePath.EDIT_PAYMENT_METHOD)
+    object TagList : Route(RoutePath.TAG_LIST_PATH)
+    object TagDetail : Route(RoutePath.TAG_DETAILS_PATH)
+    object BudgetList : Route(RoutePath.BUDGET_LIST_PATH)
+    object CreateBudget : Route(RoutePath.CREATE_BUDGET_PATH)
+    object EditBudget : Route(RoutePath.EDIT_BUDGET_PATH)
+    object BudgetDetail : Route(RoutePath.BUDGET_DETAIL_PATH)
+    object Preference : Route(RoutePath.PREFERENCE_PATH)
+    object Appearance : Route(RoutePath.APPEARANCE_PATH)
+    object Security : Route(RoutePath.SECURITY_PATH)
+    object ChangePassword : Route(RoutePath.CHANGE_PASSWORD_PATH)
+    object Faq : Route(RoutePath.FAQ_PATH, "FAQ")
+    object HelpSupport : Route(RoutePath.HELP_SUPPORT_PATH, "Help & Support")
+    object About : Route(RoutePath.ABOUT_PATH, "About TrackIt")
+}

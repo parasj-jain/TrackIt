@@ -1,0 +1,557 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">TrackIt</string>
+    <string name="app_tagline"><![CDATA[खर्चों को ट्रैक करें। <b>अधिक बचत करें।</b><br/>अपने लक्ष्यों को प्राप्त करें।]]></string>
+
+    <!-- common -->
+    <string name="get_started">शुरू करें</string>
+    <string name="close">बंद करें</string>
+    <string name="verified">सत्यापित</string>
+    <string name="not_verified">असत्यापित</string>
+    <string name="delete">हटाएं</string>
+    <string name="edit">संपादित करें</string>
+    <string name="capital_or">या</string>
+    <string name="next">आगे</string>
+    <string name="see_all">सभी देखें</string>
+    <string name="create">बनाएं</string>
+    <string name="type">प्रकार</string>
+    <string name="save">बदलाव सहेजें</string>
+    <string name="select_type">प्रकार चुनें</string>
+    <string name="expense">खर्च</string>
+    <string name="income">आय</string>
+    <string name="transactions">लेन-देन</string>
+    <string name="amount">राशि</string>
+    <string name="clear">साफ़ करें</string>
+    <string name="clear_filter">फ़िल्टर साफ़ करें</string>
+    <string name="more_tags_format">… %1$d और</string>
+    <string name="min">न्यूनतम</string>
+    <string name="max">अधिकतम</string>
+    <string name="filter">फ़िल्टर</string>
+    <string name="reset">रीसेट करें</string>
+    <string name="apply_filter">फ़िल्टर लागू करें</string>
+    <string name="date_range">तिथि सीमा</string>
+    <string name="from">से</string>
+    <string name="to">तक</string>
+    <string name="amount_range">राशि सीमा</string>
+    <string name="all">सभी</string>
+    <string name="all_categories">सभी श्रेणियां</string>
+    <string name="all_payment_methods">सभी भुगतान विधियां</string>
+    <string name="select_date">तिथि चुनें</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="exit">बाहर निकलें</string>
+    <string name="date">तिथि</string>
+    <string name="search">खोजें</string>
+    <string name="retry">पुनः प्रयास करें</string>
+    <string name="loading">लोड हो रहा है…</string>
+    <string name="loading_subtitle">कृपया कुछ समय प्रतीक्षा करें।</string>
+    <string name="credit_card_type">क्रेडिट कार्ड</string>
+    <string name="debit_card_type">डेबिट कार्ड</string>
+    <string name="bank_account_type">बैंक खाता</string>
+    <string name="upi_type">UPI</string>
+    <string name="wallet_type">वॉलेट</string>
+    <string name="cash_type">नकद</string>
+    <string name="empty_transactions_title">अभी तक कोई लेन-देन नहीं</string>
+    <string name="empty_transactions_subtitle">इस भुगतान विधि के लिए अभी तक कोई लेन-देन नहीं जोड़ा गया है।</string>
+    <string name="week">सप्ताह</string>
+    <string name="month">महीना</string>
+    <string name="year">वर्ष</string>
+    <string name="required_star">*</string>
+    <string name="error_name_cannot_empty">नाम खाली नहीं हो सकता</string>
+    <string name="error_name_short">नाम 3 अक्षरों से अधिक होना चाहिए</string>
+    <string name="error_name_long">नाम 50 अक्षरों से कम होना चाहिए</string>
+    <string name="error_email_cannot_empty">ईमेल खाली नहीं हो सकता</string>
+    <string name="error_email_invalid">ईमेल अमान्य है</string>
+    <string name="error_password_cannot_empty">पासवर्ड खाली नहीं हो सकता</string>
+    <string name="error_password_short">पासवर्ड 6 अक्षरों से अधिक होना चाहिए</string>
+    <string name="error_password_long">पासवर्ड 20 अक्षरों से कम होना चाहिए</string>
+    <string name="error_confirm_password_cannot_empty">पासवर्ड पुष्टि खाली नहीं हो सकती</string>
+    <string name="error_confirm_password_cannot_match">पुष्टि पासवर्ड नए पासवर्ड से मेल खाना चाहिए</string>
+
+    <!-- error -->
+    <string name="common_error_title">हम आपका डेटा लोड नहीं कर सके</string>
+
+    <!-- login -->
+    <string name="login_screen_title">वापसी पर स्वागत है</string>
+    <string name="login_screen_subtitle">अपने TrackIt खाते में जारी रखने के लिए साइन इन करें।</string>
+    <string name="email_placeholder">ईमेल पता</string>
+    <string name="password_placeholder">पासवर्ड</string>
+    <string name="forgot_password">पासवर्ड भूल गए?</string>
+    <string name="login">साइन इन करें</string>
+    <string name="login_with_google">Google के साथ साइन इन करें</string>
+    <string name="register_here">खाता नहीं है? साइन अप करें</string>
+    <string name="login_successful">सफलतापूर्वक साइन इन किया गया</string>
+    <string name="login_failed">साइन इन करने में असमर्थ। कृपया अपने विवरण की जांच करें और पुनः प्रयास करें।</string>
+
+    <!-- forgot password -->
+    <string name="forgot_password_screen_title">पासवर्ड रीसेट करें</string>
+    <string name="forgot_password_screen_subtitle">अपना पंजीकृत ईमेल पता दर्ज करें और हम आपको पासवर्ड रीसेट करने के निर्देश भेजेंगे।</string>
+    <string name="forgot_password_send_button">रीसेट लिंक भेजें</string>
+    <string name="forgot_password_success_title">अपना इनबॉक्स जांचें</string>
+    <string name="forgot_password_success_message">हमने %1$s पर पासवर्ड रीसेट निर्देश भेजे हैं। कृपया अपना ईमेल जांचें।</string>
+    <string name="forgot_password_resend_button">ईमेल पुनः भेजें</string>
+    <string name="back_to_login">साइन इन पर वापस जाएं</string>
+    <string name="forgot_password_email_sent_toast">पासवर्ड रीसेट ईमेल सफलतापूर्वक भेजा गया</string>
+    <string name="forgot_password_failed_toast">पासवर्ड रीसेट ईमेल भेजने में विफल। कृपया पुनः प्रयास करें।</string>
+
+    <!-- register -->
+    <string name="register_screen_title">खाता बनाएं</string>
+    <string name="register_screen_subtitle">TrackIt का उपयोग शुरू करने के लिए अपना खाता बनाएं।</string>
+    <string name="full_name_placeholder">पूरा नाम</string>
+    <string name="create_password_placeholder">पासवर्ड बनाएं</string>
+    <string name="label_full_name">पूरा नाम</string>
+    <string name="label_email">ईमेल पता</string>
+    <string name="label_password">पासवर्ड</string>
+    <string name="create_account">खाता बनाएं</string>
+    <string name="register_with_google">Google के साथ साइन अप करें</string>
+    <string name="login_here">पहले से ही खाता है? साइन इन करें</string>
+    <string name="register_successful">खाता सफलतापूर्वक बनाया गया</string>
+    <string name="register_failed">आपका खाता बनाने में असमर्थ। कृपया पुनः प्रयास करें।</string>
+
+    <!-- onboarding -->
+    <string name="skip">छोड़ें</string>
+    <string name="onboarding_title_1">अपने खर्चों को ट्रैक करें</string>
+    <string name="onboarding_subtitle_1"><![CDATA[अपने खर्चों को आसानी से ट्रैक करें और समझें कि <b>आपका पैसा कहाँ जाता है</b>।]]></string>
+    <string name="onboarding_title_2">लक्ष्य निर्धारित करें और अधिक बचत करें</string>
+    <string name="onboarding_subtitle_2"><![CDATA[बचत लक्ष्य निर्धारित करें और <b>वित्तीय स्वतंत्रता</b> प्राप्त करने के लिए अपने बजट का प्रबंधन करें।]]></string>
+    <string name="onboarding_title_3">सुरक्षित और निजी</string>
+    <string name="onboarding_subtitle_3"><![CDATA[आपका डेटा <b>एंड-टू-एंड एन्क्रिप्शन</b> के साथ सुरक्षित है।]]></string>
+
+    <!-- Bottom Nav -->
+    <string name="bottom_nav_dashboard">डैशबोर्ड</string>
+    <string name="bottom_nav_transaction">लेन-देन</string>
+    <string name="bottom_nav_add">जोड़ें</string>
+    <string name="bottom_nav_insight">विश्लेषण</string>
+    <string name="bottom_nav_profile">प्रोफ़ाइल</string>
+
+    <!-- Dashboard -->
+    <string name="recent_transactions">हाल के लेन-देन</string>
+    <string name="month_balance"><![CDATA[<b>%s</b>]]></string>
+    <string name="card_total_income">कुल आय</string>
+    <string name="card_total_expense">कुल खर्च</string>
+    <string name="dashboard_error_subtitle">हम आपका डैशबोर्ड लोड नहीं कर सके। कृपया पुनः प्रयास करें।</string>
+
+    <!-- categories -->
+    <string name="loading_categories_title">श्रेणियां लोड हो रही हैं…</string>
+    <string name="loading_categories_subtitle">कृपया कुछ समय प्रतीक्षा करें।</string>
+    <string name="error_loading_categories_title">श्रेणियां लोड करने में असमर्थ</string>
+    <string name="error_loading_categories_subtitle">हम आपकी श्रेणियां लोड नहीं कर सके। कृपया पुनः प्रयास करें।</string>
+    <string name="create_category">श्रेणी बनाएं</string>
+    <string name="category_name">श्रेणी का नाम</string>
+    <string name="category_description">श्रेणी का विवरण</string>
+    <string name="category_type">श्रेणी का प्रकार</string>
+    <string name="error_category_name_empty">कृपया श्रेणी का नाम दर्ज करें।</string>
+    <string name="error_category_description_empty">कृपया श्रेणी का विवरण दर्ज करें।</string>
+    <string name="category">श्रेणी</string>
+    <string name="add_category">श्रेणी जोड़ें</string>
+    <string name="categories">श्रेणियां</string>
+    <string name="fetching_category_details_title">श्रेणी के विवरण लोड हो रहे हैं…</string>
+    <string name="fetching_category_details_subtitle">कृपया कुछ समय प्रतीक्षा करें।</string>
+    <string name="error_fetching_category_detail_title">श्रेणी के विवरण लोड करने में असमर्थ</string>
+    <string name="error_fetching_category_detail_subtitle">हम श्रेणी के विवरण लोड नहीं कर सके। कृपया पुनः प्रयास करें।</string>
+    <string name="category_details">श्रेणी विवरण</string>
+    <string name="edit_category">श्रेणी संपादित करें</string>
+    <string name="delete_category">श्रेणी हटाएं</string>
+    <string name="total_income">कुल आय</string>
+    <string name="total_expense_in_category"><![CDATA[<b>%s</b> में कुल खर्च]]></string>
+    <string name="total_income_in_category"><![CDATA[<b>%s</b> में कुल आय]]></string>
+    <string name="no_transactions_in_category_title">अभी तक कोई लेन-देन नहीं</string>
+    <string name="no_transactions_in_category_subtitle">इस श्रेणी के लिए अभी तक कोई लेन-देन नहीं जोड़ा गया है।</string>
+    <plurals name="x_transactions">
+        <item quantity="one">%d लेन-देन</item>
+        <item quantity="other">%d लेन-देन</item>
+    </plurals>
+    <string name="success_category_created">श्रेणी सफलतापूर्वक बनाई गई</string>
+    <string name="failed_category_creation">श्रेणी बनाने में असमर्थ। कृपया पुनः प्रयास करें।</string>
+    <string name="success_category_updated">श्रेणी सफलतापूर्वक अपडेट की गई</string>
+    <string name="failed_category_update">श्रेणी अपडेट करने में असमर्थ। कृपया पुनः प्रयास करें।</string>
+    <string name="fetching_transaction_for_category">%s के लिए लेन-देन लोड हो रहे हैं…</string>
+    <string name="error_loading_transactions_for_category">%s के लिए लेन-देन लोड करने में असमर्थ। कृपया पुनः प्रयास करें।</string>
+    <string name="no_categories_found">कोई मेल खाती श्रेणी नहीं मिली</string>
+    <string name="search_categories">श्रेणियां खोजें…</string>
+    <string name="category_delete_success">श्रेणी सफलतापूर्वक हटाई गई</string>
+    <string name="category_delete_error">श्रेणी हटाने में असमर्थ। कृपया पुनः प्रयास करें।</string>
+    <string name="delete_category_sheet_title">श्रेणी हटाएं?</string>
+    <string name="delete_category_sheet_subtitle"><![CDATA[क्या आप निश्चित रूप से इस श्रेणी को हटाना चाहते हैं?<br/><br/><b>जुड़े हुए लेन-देन बिना श्रेणी के हो जाएंगे।</b> आपका लेन-देन इतिहास हटाया नहीं जाएगा।<br/><br/><b>यह क्रिया पूर्ववत नहीं की जा सकती।</b>]]></string>
+
+    <string name="no_matching_item_found">कोई मेल खाते आइटम नहीं मिले</string>
+
+    <!-- payment methods -->
+    <string name="payment_method">भुगतान विधि</string>
+    <string name="payment_methods">भुगतान विधियां</string>
+    <string name="payment_method_types">भुगतान विधि के प्रकार</string>
+    <string name="add_payment_method">भुगतान विधि जोड़ें</string>
+    <string name="edit_payment_method">भुगतान विधि संपादित करें</string>
+    <string name="cash_payment_method_helper">नकद भुगतान के लिए किसी अतिरिक्त विवरण की आवश्यकता नहीं है।</string>
+    <string name="card_holder_name">कार्डधारक का नाम</string>
+    <string name="card_nickname_empty_error">कृपया कार्ड का उपनाम दर्ज करें।</string>
+    <string name="enter_card_holder_name">कार्डधारक का नाम</string>
+    <string name="card_last_4_digits">अंतिम 4 अंक</string>
+    <string name="card_number_empty_error">कृपया कार्ड के अंतिम 4 अंक दर्ज करें।</string>
+    <string name="enter_card_last_4_digits">अंतिम 4 अंक</string>
+    <string name="card_number_invalid_error">कृपया ठीक 4 अंक दर्ज करें।</string>
+    <string name="bank_account_name">खाता नाम</string>
+    <string name="enter_bank_account_name_empty_error">कृपया खाता नाम दर्ज करें।</string>
+    <string name="enter_bank_account_number_invalid_error">कृपया ठीक 6 अंक दर्ज करें।</string>
+    <string name="enter_bank_account_name">खाता नाम</string>
+    <string name="bank_account_last_6_digits">खाता संख्या के अंतिम 6 अंक</string>
+    <string name="bank_account_last_6_digits_empty_error">कृपया खाता संख्या के अंतिम 6 अंक दर्ज करें।</string>
+    <string name="enter_bank_account_last_6_digits">अंतिम 6 अंक</string>
+    <string name="upi_provider_name">UPI ऐप नाम (जैसे, Google Pay)</string>
+    <string name="upi_provider_empty_error">कृपया UPI ऐप नाम दर्ज करें।</string>
+    <string name="enter_upi_provider_name">UPI ऐप नाम</string>
+    <string name="upi_id">UPI आईडी</string>
+    <string name="upi_id_empty_error">कृपया UPI आईडी दर्ज करें।</string>
+    <string name="enter_upi_id">UPI आईडी</string>
+    <string name="wallet_provider_name">वॉलेट ऐप नाम (जैसे, Paytm)</string>
+    <string name="wallet_provider_empty_error">कृपया वॉलेट ऐप नाम दर्ज करें।</string>
+    <string name="enter_wallet_provider_name">वॉलेट ऐप नाम</string>
+    <string name="loading_payment_methods_title">भुगतान विधियां लोड हो रही हैं…</string>
+    <string name="loading_payment_methods_subtitle">कृपया कुछ समय प्रतीक्षा करें।</string>
+    <string name="error_loading_payment_methods_title">भुगतान विधियां लोड करने में असमर्थ</string>
+    <string name="error_loading_payment_methods_subtitle">हम आपकी भुगतान विधियां लोड नहीं कर सके। कृपया पुनः प्रयास करें।</string>
+    <string name="empty_payment_methods_title">अभी तक कोई भुगतान विधि नहीं</string>
+    <string name="empty_payment_methods_subtitle">अपने खर्चों को ट्रैक करना शुरू करने के लिए एक भुगतान विधि जोड़ें।</string>
+    <string name="loading_payment_method_title">भुगतान विधि के विवरण लोड हो रहे हैं…</string>
+    <string name="loading_payment_method_subtitle">कृपया कुछ समय प्रतीक्षा करें।</string>
+    <string name="error_loading_payment_method_title">भुगतान विधि के विवरण लोड करने में असमर्थ</string>
+    <string name="payment_method_deleted_success">भुगतान विधि सफलतापूर्वक हटाई गई</string>
+    <string name="payment_method_deleted_failure">भुगतान विधि हटाने में असमर्थ। कृपया पुनः प्रयास करें।</string>
+    <string name="payment_method_detail_failed">भुगतान विधि के विवरण लोड करने में असमर्थ। कृपया पुनः प्रयास करें।</string>
+    <string name="payment_method_creation_success">भुगतान विधि सफलतापूर्वक बनाई गई</string>
+    <string name="payment_method_creation_failed">भुगतान विधि बनाने में असमर्थ। कृपया पुनः प्रयास करें।</string>
+    <string name="payment_method_update_success">भुगतान विधि सफलतापूर्वक अपडेट की गई</string>
+    <string name="payment_method_update_failed">भुगतान विधि अपडेट करने में असमर्थ। कृपया पुनः प्रयास करें।</string>
+    <string name="credit_card_number_display_value">•••• •••• •••• %s</string>
+    <string name="credit_card_empty_suffix">••••</string>
+    <string name="bank_account_number_display_value">A/C •••••• %s</string>
+    <string name="bank_account_number_empty_suffix">••••••</string>
+    <string name="delete_payment_method_sheet_title">भुगतान विधि हटाएं?</string>
+    <string name="delete_payment_method_sheet_subtitle"><![CDATA[क्या आप निश्चित रूप से इस भुगतान विधि को हटाना चाहते हैं?<br/><br/><b>इससे जुड़े लेन-देन अपनी भुगतान विधि का विवरण खो देंगे।</b><br/><br/><b>यह क्रिया पूर्ववत नहीं की जा सकती।</b>]]></string>
+
+    <!-- profile -->
+    <string name="profile">प्रोफ़ाइल</string>
+    <string name="account">खाता</string>
+    <string name="change_password_title">पासवर्ड बदलें</string>
+    <string name="change_password_subtitle">अपना वर्तमान पासवर्ड दर्ज करें और एक नया सुरक्षित पासवर्ड चुनें।</string>
+    <string name="current_password">वर्तमान पासवर्ड</string>
+    <string name="new_password">नया पासवर्ड</string>
+    <string name="confirm_new_password">नए पासवर्ड की पुष्टि करें</string>
+    <string name="update_password">पासवर्ड अपडेट करें</string>
+    <string name="password_updated_success">पासवर्ड सफलतापूर्वक अपडेट किया गया</string>
+    <string name="password_updated_failed">पासवर्ड अपडेट करने में विफल</string>
+    <string name="enter_all_fields">कृपया पासवर्ड के सभी फ़ील्ड भरें</string>
+    <string name="preference">प्राथमिकता</string>
+    <string name="smart_features">स्मार्ट विशेषताएं</string>
+    <string name="appearance">उपस्थिति</string>
+    <string name="security">सुरक्षा</string>
+    <string name="app_lock">ऐप लॉक</string>
+    <string name="app_lock_description">ऐप खोलने के लिए पिन या बायोमेट्रिक प्रमाणीकरण की आवश्यकता होगी</string>
+    <string name="auto_lock">ऑटो लॉक</string>
+    <string name="select_auto_lock_time">ऑटो-लॉक अवधि चुनें</string>
+    <string name="help_and_support">सहायता और समर्थन</string>
+    <string name="about_trackit">TrackIt के बारे में</string>
+    <string name="logout">लॉग आउट</string>
+
+    <!-- preference / financial settings -->
+    <string name="currency">मुद्रा</string>
+    <string name="home_screen">होम स्क्रीन</string>
+    <string name="default_transaction_type">डिफ़ॉल्ट लेन-देन प्रकार</string>
+    <string name="default_category">डिफ़ॉल्ट श्रेणी</string>
+    <string name="default_payment_method">डिफ़ॉल्ट भुगतान विधि</string>
+    <string name="date_format">तिथि प्रारूप</string>
+
+    <!-- transactions -->
+    <string name="loading_transaction_details_title">लेन-देन के विवरण लोड हो रहे हैं…</string>
+    <string name="loading_transaction_details_subtitle">कृपया कुछ समय प्रतीक्षा करें।</string>
+    <string name="error_loading_transaction_details_title">लेन-देन के विवरण लोड करने में असमर्थ</string>
+    <string name="transaction_details">लेन-देन विवरण</string>
+    <string name="edit_transaction">लेन-देन संपादित करें</string>
+    <string name="update_transaction">लेन-देन अपडेट करें</string>
+    <string name="select_category">एक श्रेणी चुनें</string>
+    <string name="select_payment_method">एक भुगतान विधि चुनें</string>
+    <string name="delete_transaction_title">लेन-देन हटाएं?</string>
+    <string name="delete_transaction_confirmation_message"><![CDATA[क्या आप निश्चित रूप से इस लेन-देन को हटाना चाहते हैं?<br/><br/><b>यह क्रिया पूर्ववत नहीं की जा सकती।</b>]]></string>
+    <string name="merchant_name">व्यापारी का नाम</string>
+    <string name="merchant_or_payee_name">व्यापारी या प्राप्तकर्ता का नाम</string>
+    <string name="details_optional">नोट्स (वैकल्पिक)</string>
+    <string name="details_placeholder">नोट्स या विवरण जोड़ें</string>
+    <string name="add_transaction">लेन-देन जोड़ें</string>
+    <string name="loading_transactions_title">लेन-देन लोड हो रहे हैं…</string>
+    <string name="loading_transactions_subtitle">कृपया कुछ समय प्रतीक्षा करें।</string>
+    <string name="error_loading_transactions_title">लेन-देन लोड करने में असमर्थ</string>
+    <string name="error_loading_transactions_subtitle">हम आपके लेन-देन लोड नहीं कर सके। कृपया पुनः प्रयास करें।</string>
+    <string name="error_filter_date_invalid">प्रारंभ तिथि अंतिम तिथि के बाद नहीं हो सकती।</string>
+    <string name="error_filter_amount_invalid">न्यूनतम राशि अधिकतम राशि से अधिक नहीं हो सकती।</string>
+    <string name="transaction_creation_success">लेन-देन सफलतापूर्वक जोड़ा गया</string>
+    <string name="transaction_creation_failed">लेन-देन जोड़ने में असमर्थ। कृपया पुनः प्रयास करें।</string>
+    <string name="transaction_update_success">लेन-देन सफलतापूर्वक अपडेट किया गया</string>
+    <string name="transaction_update_failed">लेन-देन अपडेट करने में असमर्थ। कृपया पुनः प्रयास करें।</string>
+    <string name="transaction_delete_success">लेन-देन सफलतापूर्वक हटाया गया</string>
+    <string name="transaction_delete_failed">लेन-देन हटाने में असमर्थ। कृपया पुनः प्रयास करें।</string>
+    <string name="error_transaction_load">लेन-देन लोड करने में असमर्थ। कृपया पुनः प्रयास करें।</string>
+    <string name="loading_transaction_meta">लोड हो रहा है…</string>
+    <string name="error_transaction_meta_to_create">लेन-देन बनाने के लिए आवश्यक डेटा लोड करने में असमर्थ।</string>
+    <string name="error_transaction_meta_to_update">लेन-देन अपडेट करने के लिए आवश्यक डेटा लोड करने में असमर्थ।</string>
+    <string name="no_transaction_found">लेन-देन नहीं मिला।</string>
+
+    <!-- Insight -->
+    <string name="insight">विश्लेषण</string>
+    <string name="total_expense">कुल खर्च</string>
+    <string name="empty_expense_data">इस अवधि के लिए अभी तक कोई खर्च दर्ज नहीं किया गया है।</string>
+    <string name="top_categories">शीर्ष श्रेणियां</string>
+    <string name="empty_category_data">इस अवधि के दौरान किसी भी श्रेणी का उपयोग नहीं किया गया।</string>
+    <string name="cash_flow">कैश फ्लो</string>
+    <string name="empty_cash_flow_data">इस अवधि के लिए कोई कैश फ्लो डेटा उपलब्ध नहीं है।</string>
+    <string name="top_spending">सबसे बड़े खर्च</string>
+    <string name="key_points">मुख्य बिंदु</string>
+    <string name="weekly_spending_more_text"><![CDATA[आपने पिछले सप्ताह की तुलना में <b>%1$.2f%%</b> अधिक खर्च किया]]></string>
+    <string name="weekly_spending_less_text"><![CDATA[आपने पिछले सप्ताह की तुलना में <b>%1$.2f%%</b> कम खर्च किया]]></string>
+    <string name="monthly_spending_more_text"><![CDATA[आपने पिछले महीने की तुलना में <b>%1$.2f%%</b> अधिक खर्च किया]]></string>
+    <string name="monthly_spending_less_text"><![CDATA[आपने पिछले महीने की तुलना में <b>%1$.2f%%</b> कम खर्च किया]]></string>
+    <string name="yearly_spending_more_text"><![CDATA[आपने पिछले वर्ष की तुलना में <b>%1$.2f%%</b> अधिक खर्च किया]]></string>
+    <string name="yearly_spending_less_text"><![CDATA[आपने पिछले वर्ष की तुलना में <b>%1$.2f%%</b> कम खर्च किया]]></string>
+    <string name="previous_period">पिछली अवधि</string>
+    <string name="next_period">अगली अवधि</string>
+    <string name="loading_insight_data_title">विश्लेषण लोड हो रहा है…</string>
+    <string name="loading_insight_data_subtitle">कृपया कुछ समय प्रतीक्षा करें।</string>
+    <string name="error_loading_insight_data_title">विश्लेषण लोड करने में असमर्थ</string>
+    <string name="error_loading_insight_data_subtitle">हम आपका विश्लेषण लोड नहीं कर सके। कृपया पुनः प्रयास करें।</string>
+
+    <!-- Tags -->
+    <string name="tags">टैग</string>
+    <string name="all_tags">सभी टैग</string>
+    <string name="error_empty_tag">कृपया एक टैग नाम दर्ज करें।</string>
+    <string name="create_new_tag">नया टैग बनाएं</string>
+    <string name="fetching_tags_title">टैग लोड हो रहे हैं…</string>
+    <string name="fetching_tags_subtitle">कृपया कुछ समय प्रतीक्षा करें।</string>
+    <string name="error_loading_tags_title">टैग लोड करने में असमर्थ</string>
+    <string name="error_loading_tags_subtitle">हम आपके टैग लोड नहीं कर सके। कृपया पुनः प्रयास करें।</string>
+    <string name="empty_tags_title">अभी तक कोई टैग नहीं</string>
+    <string name="empty_tags_subtitle">अपने लेन-देन को व्यवस्थित करने और उन्हें आसानी से फ़िल्टर करने के लिए टैग बनाएं।</string>
+    <string name="no_tags_found">कोई मेल खाता टैग नहीं मिला</string>
+    <string name="search_tags">टैग खोजें…</string>
+    <string name="enter_tag_name_placeholder">टैग का नाम</string>
+    <string name="tag_created_success">टैग सफलतापूर्वक बनाया गया</string>
+    <string name="tag_created_failed">टैग बनाने में असमर्थ। कृपया पुनः प्रयास करें।</string>
+    <string name="tag_deleted_success">टैग सफलतापूर्वक हटाया गया</string>
+    <string name="tag_deleted_failed">टैग हटाने में असमर्थ। कृपया पुनः प्रयास करें।</string>
+    <string name="tag_updated_success">टैग सफलतापूर्वक अपडेट किया गया</string>
+    <string name="tag_updated_failed">टैग अपडेट करने में असमर्थ। कृपया पुनः प्रयास करें।</string>
+    <string name="edit_tag">टैग संपादित करें</string>
+    <string name="delete_tag_sheet_title">टैग हटाएं?</string>
+    <string name="delete_tag_sheet_subtitle"><![CDATA[क्या आप निश्चित रूप से इस टैग को हटाना चाहते हैं?<br/><br/><b>यह क्रिया पूर्ववत नहीं की जा सकती।</b>]]></string>
+
+    <!-- Budget -->
+    <string name="budget">बजट</string>
+    <string name="budgets">बजट</string>
+    <string name="create_budget">बजट बनाएं</string>
+    <string name="update_budget">बजट अपडेट करें</string>
+    <string name="budget_name">बजट का नाम</string>
+    <string name="budget_amount">बजट राशि</string>
+    <string name="budget_start_date">प्रारंभ तिथि</string>
+    <string name="budget_end_date">अंतिम तिथि</string>
+    <string name="budget_name_placeholder">बजट का नाम</string>
+    <string name="budget_amount_placeholder">राशि</string>
+    <string name="text_all_expenses">सभी खर्च</string>
+    <string name="text_of">का</string>
+    <string name="text_budget_metadata_load_failed">बजट के लिए आवश्यक डेटा लोड करने में असमर्थ।</string>
+    <string name="text_budget_created_successfully">बजट सफलतापूर्वक बनाया गया</string>
+    <string name="text_budget_updated_successfully">बजट सफलतापूर्वक अपडेट किया गया</string>
+    <string name="text_budget_deleted_successfully">बजट सफलतापूर्वक हटाया गया</string>
+    <string name="text_budget_creation_failed">बजट बनाने में असमर्थ। कृपया पुनः प्रयास करें।</string>
+    <string name="text_budget_update_failed">बजट अपडेट करने में असमर्थ। कृपया पुनः प्रयास करें।</string>
+    <string name="text_budget_delete_failed">बजट हटाने में असमर्थ। कृपया पुनः प्रयास करें।</string>
+    <string name="err_budget_name_cannot_empty">कृपया बजट का नाम दर्ज करें।</string>
+    <string name="err_budget_amount_cannot_empty">कृपया बजट राशि दर्ज करें।</string>
+    <string name="err_budget_amount_invalid">बजट राशि 0 से अधिक होनी चाहिए।</string>
+    <string name="err_budget_start_date_invalid">कृपया एक प्रारंभ तिथि चुनें।</string>
+    <string name="err_budget_end_date_invalid">कृपया एक अंतिम तिथि चुनें।</string>
+    <string name="err_budget_failed_to_load">बजट विवरण लोड करने में असमर्थ। कृपया पुनः प्रयास करें।</string>
+    <string name="delete_budget_sheet_title">बजट हटाएं?</string>
+    <string name="delete_budget_sheet_subtitle"><![CDATA[क्या आप निश्चित रूप से इस बजट को हटाना चाहते हैं?<br/><br/><b>जुड़े हुए लेन-देन बिना श्रेणी के हो जाएंगे।</b> आपका लेन-देन इतिहास हटाया नहीं जाएगा।<br/><br/><b>यह क्रिया पूर्ववत नहीं की जा सकती।</b>]]></string>
+
+    <string name="loading_budgets_title">बजट लोड हो रहे हैं…</string>
+    <string name="loading_budgets_subtitle">कृपया कुछ समय प्रतीक्षा करें।</string>
+    <string name="error_loading_budgets_title">बजट लोड करने में असमर्थ</string>
+    <string name="error_loading_budgets_subtitle">हम आपके बजट लोड नहीं कर सके। कृपया पुनः प्रयास करें।</string>
+    <string name="empty_budgets_title">अभी तक कोई बजट नहीं</string>
+    <string name="empty_budgets_subtitle">खर्च की सीमाएं निर्धारित करने और अपने खर्चों को नियंत्रण में रखने के लिए बजट बनाएं।</string>
+    <string name="active_budgets">सक्रिय बजट</string>
+    <string name="upcoming_budgets">आगामी बजट</string>
+    <string name="previous_budgets">पिछला बजट</string>
+
+    <!-- Settings -->
+    <string name="settings_language">भाषा</string>
+    <string name="settings_currency">मुद्रा</string>
+    <string name="settings_date_format">तिथि प्रारूप</string>
+    <string name="settings_theme">थीम</string>
+    <string name="settings_theme_light">लाइट</string>
+    <string name="settings_theme_dark">डार्क</string>
+    <string name="settings_theme_system">सिस्टम डिफ़ॉल्ट</string>
+
+    <!-- connectivity & error strings -->
+    <string name="net_no_internet">कोई इंटरनेट कनेक्शन नहीं है। अपने नेटवर्क की जांच करें और पुनः प्रयास करें।</string>
+    <string name="net_connection_unstable">कनेक्शन अस्थिर है…</string>
+    <string name="net_back_online">वापस ऑनलाइन</string>
+    <string name="error_request_timed_out">अनुरोध का समय समाप्त हो गया। कृपया पुनः प्रयास करें।</string>
+    <string name="error_server_unreachable">हम सर्वर से कनेक्ट नहीं हो सके। कृपया बाद में पुनः प्रयास करें।</string>
+    <string name="error_session_expired">सत्र समाप्त हो गया</string>
+    <string name="error_access_denied">अनुमति अस्वीकृत</string>
+    <string name="error_resource_not_found">संसाधन नहीं मिला</string>
+    <string name="error_too_many_requests">अत्यधिक अनुरोध</string>
+    <string name="error_client_error">अनुरोध में कुछ गलत हो गया</string>
+    <string name="error_server_error">सर्वर त्रुटि (%1$d)</string>
+    <string name="error_data_error">हम डेटा प्रोसेस नहीं कर सके</string>
+    <string name="error_unexpected_error">कुछ गलत हो गया</string>
+    <string name="error_default_unexpected_message">कुछ गलत हो गया। कृपया पुनः प्रयास करें।</string>
+    <string name="error_hint_check_connection">अपना वाई-फ़ाई या मोबाइल डेटा जांचें और पुनः प्रयास करें।</string>
+    <string name="error_hint_check_signal">अपने सिग्नल की शक्ति जांचें और पुनः प्रयास करें।</string>
+    <string name="error_hint_server_unreachable">हमें कनेक्ट करने में परेशानी हो रही है। कृपया कुछ ही क्षणों में पुनः प्रयास करें।</string>
+    <string name="error_hint_login_again">जारी रखने के लिए कृपया पुनः साइन इन करें।</string>
+    <string name="error_hint_wait_moment">पुनः प्रयास करने से पहले कृपया कुछ समय प्रतीक्षा करें।</string>
+    <string name="error_hint_check_inputs">कृपया अपने दर्ज विवरण की दोबारा जांच करें और पुनः प्रयास करें।</string>
+    <string name="error_hint_contact_support">यदि समस्या बनी रहती है, तो कृपया सहायता टीम से संपर्क करें।</string>
+    <string name="error_hint_update_app">ऐप को अपडेट करके पुनः प्रयास करें।</string>
+    <string name="error_hint_try_again">कृपया पुनः प्रयास करें।</string>
+
+    <!-- Currencies -->
+    <string name="currency_usd_symbol">$</string>
+    <string name="currency_euro_symbol">€</string>
+    <string name="currency_gbp_symbol">£</string>
+    <string name="currency_jpy_symbol">¥</string>
+    <string name="currency_inr_symbol">₹</string>
+
+    <!-- Timezones -->
+    <string name="timezone_utc">समन्वित सार्वभौमिक समय (UTC)</string>
+    <string name="timezone_est">पूर्वी मानक समय (EST)</string>
+    <string name="timezone_cst">मध्य मानक समय (CST)</string>
+    <string name="timezone_mst">पहाड़ी मानक समय (MST)</string>
+    <string name="timezone_pst">प्रशांत मानक समय (PST)</string>
+    <string name="timezone_gmt">ग्रीनविच मीन टाइम (GMT)</string>
+    <string name="timezone_cet">मध्य यूरोपीय समय (CET)</string>
+    <string name="timezone_jst">जापान मानक समय (JST)</string>
+    <string name="timezone_ist">भारतीय मानक समय (IST)</string>
+
+    <string name="timezone_est_offset">-05:00</string>
+    <string name="timezone_cst_offset">-06:00</string>
+    <string name="timezone_mst_offset">-07:00</string>
+    <string name="timezone_pst_offset">-08:00</string>
+    <string name="timezone_gmt_offset">+00:00</string>
+    <string name="timezone_cet_offset">+01:00</string>
+    <string name="timezone_jst_offset">+09:00</string>
+    <string name="timezone_ist_offset">+05:30</string>
+
+    <!-- Languages -->
+    <string name="language_english">अंग्रेज़ी</string>
+    <string name="language_spanish">स्पैनिश</string>
+    <string name="language_french">फ़्रेंच</string>
+    <string name="language_german">जर्मन</string>
+    <string name="language_chinese">चीनी</string>
+    <string name="language_japanese">जापानी</string>
+    <string name="language_hindi">हिंदी</string>
+
+    <!-- Date Formats -->
+    <string name="date_format_dd_mm_yyyy">dd/MM/yyyy</string>
+    <string name="date_format_mm_dd_yyyy">MM/dd/yyyy</string>
+    <string name="date_format_yyyy_mm_dd">yyyy/MM/dd</string>
+    <string name="date_format_dd_mmm_yyyy">dd MMM yyyy</string>
+    <string name="date_format_mmm_dd_comma_yyyy">MMM dd, yyyy</string>
+
+    <string name="exit_application_title">TrackIt से बाहर निकलें?</string>
+    <string name="exit_application_subtitle"><![CDATA[क्या आप निश्चित रूप से TrackIt को बंद करना चाहते हैं?]]></string>
+
+    <string name="failed_to_load_data">डेटा लोड करने में विफल</string>
+    <string name="preference_updated_successfully">प्राथमिकता सफलतापूर्वक अपडेट की गई</string>
+    <string name="failed_to_update_preference">प्राथमिकता अपडेट करने में असमर्थ। कृपया पुनः प्रयास करें।</string>
+
+    <!-- Help & Support -->
+    <string name="help_and_support_title">सहायता और समर्थन</string>
+    <string name="faqs_title">अक्सर पूछे जाने वाले प्रश्न</string>
+    <string name="faqs_subtitle">सामान्य प्रश्नों के उत्तर पाएं</string>
+    <string name="contact_support_title">सहायता टीम से संपर्क करें</string>
+    <string name="contact_support_subtitle">हमारी टीम से संपर्क करें</string>
+    <string name="report_problem_title">समस्या की रिपोर्ट करें</string>
+    <string name="report_problem_subtitle">अगर कुछ काम नहीं कर रहा है तो हमें बताएं</string>
+    <string name="suggest_feature_title">सुविधा का सुझाव दें</string>
+    <string name="suggest_feature_subtitle">अपने विचार हमारे साथ साझा करें</string>
+    <string name="rate_app_title">ऐप को रेट करें</string>
+    <string name="rate_app_subtitle">TrackIt पसंद आ रहा है? हमें रेटिंग दें।</string>
+    <string name="privacy_policy">गोपनीयता नीति</string>
+    <string name="terms_of_service">सेवा की शर्तें</string>
+
+    <!-- About TrackIt -->
+    <string name="about_overview_content">TrackIt एक आधुनिक, विशेषताओं से भरपूर व्यक्तिगत वित्त प्रबंधन ऐप है जो आपको खर्चों को ट्रैक करने, बजट प्रबंधित करने, कस्टम श्रेणियों और टैग के साथ लेन-देन व्यवस्थित करने और उपयोगी वित्तीय जानकारी प्राप्त करने में मदद करने के लिए डिज़ाइन किया गया है।</string>
+    <string name="about_visit_website">वेबसाइट पर जाएं</string>
+    <string name="about_visit_website_subtitle">प्रोजेक्ट रिपॉजिटरी और नवीनतम अपडेट देखें</string>
+    <string name="about_privacy_policy_subtitle">हमारी गोपनीयता प्रतिबद्धता पढ़ें</string>
+    <string name="about_terms_of_service_subtitle">हमारे नियम और शर्तों की समीक्षा करें</string>
+    <string name="about_share_app">ऐप साझा करें</string>
+    <string name="about_share_app_subtitle">दोस्तों और परिवार के साथ TrackIt साझा करें</string>
+    <string name="about_developer_title">पारस जैन द्वारा ❤️ के साथ विकसित</string>
+
+    <!-- FAQ -->
+    <string name="faq_title">अक्सर पूछे जाने वाले प्रश्न</string>
+    <string name="faq_search_placeholder">प्रश्न खोजें…</string>
+    <string name="faq_empty_title">कोई मेल खाते प्रश्न नहीं मिले</string>
+    <string name="faq_empty_subtitle">विभिन्न कीवर्ड के साथ खोजने का प्रयास करें या किसी अन्य श्रेणी का चयन करें।</string>
+
+    <!-- FAQ Categories -->
+    <string name="faq_category_all">सभी</string>
+    <string name="faq_category_general">सामान्य</string>
+    <string name="faq_category_transactions">लेन-देन</string>
+    <string name="faq_category_budgets">बजट और लक्ष्य</string>
+    <string name="faq_category_account">खाता और सुरक्षा</string>
+
+    <!-- FAQ Questions &amp; Answers -->
+    <string name="faq_q_what_is_trackit">TrackIt क्या है?</string>
+    <string name="faq_a_what_is_trackit">TrackIt आपको खर्चों को ट्रैक करने, बजट प्रबंधित करने, लेन-देन व्यवस्थित करने और आपकी खर्च करने की आदतों को समझने में मदद करता है।</string>
+
+    <string name="faq_q_is_trackit_free">क्या TrackIt का उपयोग मुफ़्त है?</string>
+    <string name="faq_a_is_trackit_free">हां। TrackIt में बिना किसी शुल्क के व्यय ट्रैकिंग, श्रेणी प्रबंधन, बजट निर्माण और व्यय रिपोर्ट शामिल हैं।</string>
+
+    <string name="faq_q_add_transaction">मैं नया लेन-देन कैसे जोड़ूं?</string>
+    <string name="faq_a_add_transaction">होम या लेन-देन स्क्रीन पर प्लस (+) बटन दबाएं। राशि दर्ज करें, खर्च या आय चुनें, एक श्रेणी और भुगतान विधि चुनें, फिर सहेजें पर टैप करें।</string>
+
+    <string name="faq_q_edit_delete_transaction">मैं लेन-देन को कैसे संपादित या हटा सकता हूं?</string>
+    <string name="faq_a_edit_delete_transaction">सूची में किसी भी लेन-देन पर उसके विवरण स्क्रीन खोलने के लिए टैप करें। इसे अपडेट करने या हटाने के लिए शीर्ष बार में संपादित करें या हटाएं बटन का उपयोग करें।</string>
+
+    <string name="faq_q_filter_transactions">मैं अपने लेन-देन को फ़िल्टर कैसे करूं?</string>
+    <string name="faq_a_filter_transactions">लेन-देन टैब पर, फ़िल्टर आइकन पर टैप करें। आप तिथि सीमा, राशि सीमा, श्रेणियों, भुगतान विधियों या कस्टम टैग द्वारा लेन-देन को फ़िल्टर कर सकते हैं।</string>
+
+    <string name="faq_q_create_budget">TrackIt में बजट कैसे काम करते हैं?</string>
+    <string name="faq_a_create_budget">खाता > बजट पर जाएं और बजट बनाएं पर टैप करें। आप मासिक या कस्टम समय सीमा पर विशिष्ट श्रेणियों या समग्र खर्चों के लिए खर्च की सीमाएं निर्धारित कर सकते हैं।</string>
+
+    <string name="faq_q_custom_categories">क्या मैं कस्टम श्रेणियां और टैग बना सकता हूं?</string>
+    <string name="faq_a_custom_categories">हां। अपने लेन-देन को व्यवस्थित करने के लिए श्रेणियां और टैग बनाने के लिए खाता > श्रेणियां या खाता > टैग पर जाएं।</string>
+
+    <string name="faq_q_data_security">क्या मेरा वित्तीय डेटा सुरक्षित है?</string>
+    <string name="faq_a_data_security">TrackIt को आपके वित्तीय डेटा की सुरक्षा के लिए डिज़ाइन किया गया है। आप खाता > सुरक्षा में पिन या बायोमेट्रिक प्रमाणीकरण के साथ ऐप लॉक भी सक्षम कर सकते हैं।</string>
+
+    <string name="faq_q_change_currency">मैं अपनी मुद्रा या तिथि प्रारूप कैसे बदलूं?</string>
+    <string name="faq_a_change_currency">अपनी डिफ़ॉल्ट मुद्रा, तिथि प्रारूप, संख्या प्रारूप या डिफ़ॉल्ट भुगतान विधि बदलने के लिए खाता > प्राथमिकताएं पर जाएं।</string>
+
+    <string name="faq_q_dark_mode">क्या TrackIt डार्क मोड का समर्थन करता है?</string>
+    <string name="faq_a_dark_mode">हां। लाइट, डार्क या सिस्टम डिफ़ॉल्ट चुनने के लिए खाता > उपस्थिति पर जाएं।</string>
+
+    <string name="unlock_trackit">TrackIt को अनलॉक करें</string>
+    <string name="device_auth_failed">प्रमाणीकरण विफल रहा। कृपया पुनः प्रयास करें।</string>
+    <string name="device_lock_verification">डिवाइस लॉक सत्यापन</string>
+    <string name="device_lock_subtitle">अपने डिवाइस लॉक या बायोमेट्रिक का उपयोग करके प्रमाणित करें</string>
+    <string name="no_device_screen_lock">इस डिवाइस पर कोई डिवाइस स्क्रीन लॉक सेट नहीं है।</string>
+    <string name="no_activity_found">कोई गतिविधि नहीं मिली।</string>
+    <string name="device_authentication">डिवाइस प्रमाणीकरण</string>
+    <string name="device_authentication_description">एंड्रॉइड द्वारा प्रबंधित आपके फोन की स्क्रीन लॉक (पिन, पैटर्न, पासवर्ड, फिंगरप्रिंट या फेस) का उपयोग करता है।</string>
+    <string name="test_device_lock">डिवाइस लॉक का परीक्षण करें</string>
+    <string name="device_lock_successful">डिवा डिवाइस लॉक सत्यापन सफल रहा</string>
+    <string name="logout_confirmation_title">TrackIt से लॉग आउट करें?</string>
+    <string name="logout_confirmation_subtitle"><![CDATA[क्या आप निश्चित रूप से लॉग आउट करना चाहते हैं? अपने खाते और डेटा तक पहुँचने के लिए आपको फिर से साइन इन करना होगा।]]></string>
+    <string name="app_is_locked">ऐप लॉक है</string>
+    <string name="please_authenticate_to_continue">जारी रखने के लिए कृपया प्रमाणित करें</string>
+    <string name="unlock">अनलॉक करें</string>
+
+    <string name="share_app_subject">TrackIt - एक्सपेंस ट्रैकर</string>
+    <string name="share_app_text">TrackIt देखें, बेहतरीन व्यक्तिगत वित्त और व्यय ट्रैकिंग ऐप! इसे अभी डाउनलोड करें।</string>
+    <string name="share_app_chooser_title">TrackIt साझा करें</string>
+
+</resources>

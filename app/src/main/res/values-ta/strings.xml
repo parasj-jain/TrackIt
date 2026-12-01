@@ -1,0 +1,557 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">TrackIt</string>
+    <string name="app_tagline"><![CDATA[செலவுகளைக் கண்காணிக்கவும். <b>அதிகமாகச் சேமிக்கவும்.</b><br/>உங்கள் இலக்குகளை அடையுங்கள்.]]></string>
+
+    <!-- common -->
+    <string name="get_started">தொடங்குங்கள்</string>
+    <string name="close">மூடு</string>
+    <string name="verified">சரிபார்க்கப்பட்டது</string>
+    <string name="not_verified">சரிபார்க்கப்படவில்லை</string>
+    <string name="delete">நீக்கு</string>
+    <string name="edit">திருத்து</string>
+    <string name="capital_or">அல்லது</string>
+    <string name="next">அடுத்து</string>
+    <string name="see_all">அனைத்தையும் பார்</string>
+    <string name="create">உருவாக்கு</string>
+    <string name="type">வகை</string>
+    <string name="save">மாற்றங்களைச் சேமி</string>
+    <string name="select_type">வகையைத் தேர்ந்தெடு</string>
+    <string name="expense">செலவு</string>
+    <string name="income">வருமானம்</string>
+    <string name="transactions">பரிவர்த்தனைகள்</string>
+    <string name="amount">தொகை</string>
+    <string name="clear">அழி</string>
+    <string name="clear_filter">வடிகட்டிகளை நீக்கு</string>
+    <string name="more_tags_format">… மேலும் %1$d</string>
+    <string name="min">குறைந்தபட்சம்</string>
+    <string name="max">அதிகபட்சம்</string>
+    <string name="filter">வடிகட்டிகள்</string>
+    <string name="reset">மீட்டமை</string>
+    <string name="apply_filter">வடிகட்டிகளைப் பயன்படுத்து</string>
+    <string name="date_range">தேதி வரம்பு</string>
+    <string name="from">இருந்து</string>
+    <string name="to">வரை</string>
+    <string name="amount_range">தொகை வரம்பு</string>
+    <string name="all">அனைத்தும்</string>
+    <string name="all_categories">அனைத்து பகுப்புகளும்</string>
+    <string name="all_payment_methods">அனைத்து செலுத்தல் முறைகளும்</string>
+    <string name="select_date">தேதியைத் தேர்ந்தெடு</string>
+    <string name="cancel">ரத்துசெய்</string>
+    <string name="exit">வெளியேறு</string>
+    <string name="date">தேதி</string>
+    <string name="search">தேடு</string>
+    <string name="retry">மீண்டும் முயல்க</string>
+    <string name="loading">ஏற்றுகிறது…</string>
+    <string name="loading_subtitle">தயவுசெய்து சிறிது நேரம் காத்திருக்கவும்.</string>
+    <string name="credit_card_type">கிரெடிட் கார்டு</string>
+    <string name="debit_card_type">டெபிட் கார்டு</string>
+    <string name="bank_account_type">வங்கி கணக்கு</string>
+    <string name="upi_type">UPI</string>
+    <string name="wallet_type">வாலட்</string>
+    <string name="cash_type">ரொக்கம்</string>
+    <string name="empty_transactions_title">இதுவரை பரிவர்த்தனைகள் எதுவும் இல்லை</string>
+    <string name="empty_transactions_subtitle">இந்தச் செலுத்தல் முறைக்கு இதுவரை எந்தப் பரிவர்த்தனையும் சேர்க்கப்படவில்லை.</string>
+    <string name="week">வாரம்</string>
+    <string name="month">மாதம்</string>
+    <string name="year">ஆண்டு</string>
+    <string name="required_star">*</string>
+    <string name="error_name_cannot_empty">பெயர் காலியாக இருக்கக்கூடாது</string>
+    <string name="error_name_short">பெயர் 3 எழுத்துகளுக்கு மேல் இருக்க வேண்டும்</string>
+    <string name="error_name_long">பெயர் 50 எழுத்துகளுக்குள் இருக்க வேண்டும்</string>
+    <string name="error_email_cannot_empty">மின்னஞ்சல் காலியாக இருக்கக்கூடாது</string>
+    <string name="error_email_invalid">மின்னஞ்சல் செல்லாதது</string>
+    <string name="error_password_cannot_empty">கடவுச்சொல் காலியாக இருக்கக்கூடாது</string>
+    <string name="error_password_short">கடவுச்சொல் 6 எழுத்துகளுக்கு மேல் இருக்க வேண்டும்</string>
+    <string name="error_password_long">கடவுச்சொல் 20 எழுத்துகளுக்குள் இருக்க வேண்டும்</string>
+    <string name="error_confirm_password_cannot_empty">கடவுச்சொல் உறுதிப்படுத்தல் காலியாக இருக்கக்கூடாது</string>
+    <string name="error_confirm_password_cannot_match">உறுதிப்படுத்தல் கடவுச்சொல் புதிய கடவுச்சொல்லுடன் பொருந்த வேண்டும்</string>
+
+    <!-- error -->
+    <string name="common_error_title">உங்கள் தரவை ஏற்ற முடியவில்லை</string>
+
+    <!-- login -->
+    <string name="login_screen_title">மீண்டும் வருக</string>
+    <string name="login_screen_subtitle">உங்கள் TrackIt கணக்கில் தொடர உள்நுழையவும்.</string>
+    <string name="email_placeholder">மின்னஞ்சல் முகவரி</string>
+    <string name="password_placeholder">கடவுச்சொல்</string>
+    <string name="forgot_password">கடவுச்சொல்லை மறந்துவிட்டீர்களா?</string>
+    <string name="login">உள்நுழை</string>
+    <string name="login_with_google">Google மூலம் உள்நுழையவும்</string>
+    <string name="register_here">கணக்கு இல்லையா? பதிவு செய்யவும்</string>
+    <string name="login_successful">வெற்றிகரமாக உள்நுழைந்தது</string>
+    <string name="login_failed">உள்நுழைய முடியவில்லை. விவரங்களைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.</string>
+
+    <!-- forgot password -->
+    <string name="forgot_password_screen_title">கடவுச்சொல்லை மீட்டமைக்க</string>
+    <string name="forgot_password_screen_subtitle">பதிவுசெய்த மின்னஞ்சல் முகவரியை உள்ளிடவும், கடவுச்சொல்லை மீட்டமைப்பதற்கான வழிமுறைகளை அனுப்புவோம்.</string>
+    <string name="forgot_password_send_button">மீட்டமைப்பு இணைப்பை அனுப்புக</string>
+    <string name="forgot_password_success_title">மின்னஞ்சலைச் சரிபார்க்கவும்</string>
+    <string name="forgot_password_success_message">கடவுச்சொல் மீட்டமைப்பு வழிமுறைகளை %1$s க்கு அனுப்பியுள்ளோம். மின்னஞ்சலைச் சரிபார்க்கவும்.</string>
+    <string name="forgot_password_resend_button">மின்னஞ்சலை மீண்டும் அனுப்புக</string>
+    <string name="back_to_login">உள்நுழைவுக்குத் திரும்பு</string>
+    <string name="forgot_password_email_sent_toast">கடவுச்சொல் மீட்டமைப்பு மின்னஞ்சல் அனுப்பப்பட்டது</string>
+    <string name="forgot_password_failed_toast">கடவுச்சொல் மீட்டமைப்பு மின்னஞ்சல் அனுப்புவதில் தோல்வி. மீண்டும் முயல்க.</string>
+
+    <!-- register -->
+    <string name="register_screen_title">கணக்கை உருவாக்கு</string>
+    <string name="register_screen_subtitle">TrackIt ஐப் பயன்படுத்தத் தொடங்க உங்கள் கணக்கை உருவாக்கவும்.</string>
+    <string name="full_name_placeholder">முழு பெயர்</string>
+    <string name="create_password_placeholder">கடவுச்சொல்லை உருவாக்கவும்</string>
+    <string name="label_full_name">முழு பெயர்</string>
+    <string name="label_email">மின்னஞ்சல் முகவரி</string>
+    <string name="label_password">கடவுச்சொல்</string>
+    <string name="create_account">கணக்கை உருவாக்கு</string>
+    <string name="register_with_google">Google மூலம் பதிவு செய்யவும்</string>
+    <string name="login_here">ஏற்கனவே கணக்கு உள்ளதா? உள்நுழையவும்</string>
+    <string name="register_successful">கணக்கு வெற்றிகரமாக உருவாக்கப்பட்டது</string>
+    <string name="register_failed">கணக்கை உருவாக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+
+    <!-- onboarding -->
+    <string name="skip">தவிர்</string>
+    <string name="onboarding_title_1">செலவுகளைக் கண்காணிக்கவும்</string>
+    <string name="onboarding_subtitle_1"><![CDATA[செலவுகளை எளிதாகக் கண்காணித்து <b>உங்கள் பணம் எங்கு செல்கிறது</b> என்பதைப் புரிந்துகொள்ளுங்கள்.]]></string>
+    <string name="onboarding_title_2">இலக்குகளை அமைத்து அதிகம் சேமிக்கவும்</string>
+    <string name="onboarding_subtitle_2"><![CDATA[சேமிப்பு இலக்குகளை அமைத்து <b>நிதிச் சுதந்திரத்தைப்</b> பெற பட்ஜெட்டை நிர்வகிக்கவும்.]]></string>
+    <string name="onboarding_title_3">பாதுகாப்பானது மற்றும் தனிப்பட்டது</string>
+    <string name="onboarding_subtitle_3"><![CDATA[உங்கள் தரவு <b>முனைக்கு முனை குறியாக்கத்துடன்</b> பாதுகாக்கப்படுகிறது.]]></string>
+
+    <!-- Bottom Nav -->
+    <string name="bottom_nav_dashboard">டாஷ்போர்டு</string>
+    <string name="bottom_nav_transaction">பரிவர்த்தனைகள்</string>
+    <string name="bottom_nav_add">சேர்</string>
+    <string name="bottom_nav_insight">பகுப்பாய்வு</string>
+    <string name="bottom_nav_profile">சுயவிவரம்</string>
+
+    <!-- Dashboard -->
+    <string name="recent_transactions">சமீபத்திய பரிவர்த்தனைகள்</string>
+    <string name="month_balance"><![CDATA[<b>%s</b>]]></string>
+    <string name="card_total_income">மொத்த வருமானம்</string>
+    <string name="card_total_expense">மொத்த செலவுகள்</string>
+    <string name="dashboard_error_subtitle">டாஷ்போர்டை ஏற்ற முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+
+    <!-- categories -->
+    <string name="loading_categories_title">பகுப்புகள் ஏற்றப்படுகின்றன…</string>
+    <string name="loading_categories_subtitle">தயவுசெய்து சிறிது நேரம் காத்திருக்கவும்.</string>
+    <string name="error_loading_categories_title">பகுப்புகளை ஏற்ற முடியவில்லை</string>
+    <string name="error_loading_categories_subtitle">பகுப்புகளை ஏற்ற முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="create_category">பகுப்பை உருவாக்கு</string>
+    <string name="category_name">பகுப்பின் பெயர்</string>
+    <string name="category_description">பகுப்பின் விளக்கம்</string>
+    <string name="category_type">பகுப்பின் வகை</string>
+    <string name="error_category_name_empty">தயவுசெய்து பகுப்பின் பெயரை உள்ளிடவும்.</string>
+    <string name="error_category_description_empty">தயவுசெய்து பகுப்பின் விளக்கத்தை உள்ளிடவும்.</string>
+    <string name="category">பகுப்பு</string>
+    <string name="add_category">பகுப்பைச் சேர்</string>
+    <string name="categories">பகுப்புகள்</string>
+    <string name="fetching_category_details_title">பகுப்பு விவரங்கள் ஏற்றப்படுகின்றன…</string>
+    <string name="fetching_category_details_subtitle">தயவுசெய்து சிறிது நேரம் காத்திருக்கவும்.</string>
+    <string name="error_fetching_category_detail_title">பகுப்பு விவரங்களை ஏற்ற முடியவில்லை</string>
+    <string name="error_fetching_category_detail_subtitle">பகுப்பு விவரங்களை ஏற்ற முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="category_details">பகுப்பு விவரங்கள்</string>
+    <string name="edit_category">பகுப்பைத் திருத்து</string>
+    <string name="delete_category">பகுப்பை நீக்கு</string>
+    <string name="total_income">மொத்த வருமானம்</string>
+    <string name="total_expense_in_category"><![CDATA[<b>%s</b> இல் மொத்த செலவு]]></string>
+    <string name="total_income_in_category"><![CDATA[<b>%s</b> இல் மொத்த வருமானம்]]></string>
+    <string name="no_transactions_in_category_title">இதுவரை பரிவர்த்தனைகள் எதுவும் இல்லை</string>
+    <string name="no_transactions_in_category_subtitle">இந்த பகுப்பிற்கு இதுவரை எந்தப் பரிவர்த்தனையும் சேர்க்கப்படவில்லை.</string>
+    <plurals name="x_transactions">
+        <item quantity="one">%d பரிவர்த்தனை</item>
+        <item quantity="other">%d பரிவர்த்தனைகள்</item>
+    </plurals>
+    <string name="success_category_created">பகுப்பு வெற்றிகரமாக உருவாக்கப்பட்டது</string>
+    <string name="failed_category_creation">பகுப்பை உருவாக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="success_category_updated">பகுப்பு வெற்றிகரமாக புதுப்பிக்கப்பட்டது</string>
+    <string name="failed_category_update">பகுப்பைப் புதுப்பிக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="fetching_transaction_for_category">%s க்கான பரிவர்த்தனைகள் ஏற்றப்படுகின்றன…</string>
+    <string name="error_loading_transactions_for_category">%s க்கான பரிவர்த்தனைகளை ஏற்ற முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="no_categories_found">பொருந்தும் பகுப்புகள் எதுவும் காணப்படவில்லை</string>
+    <string name="search_categories">பகுப்புகளைத் தேடு…</string>
+    <string name="category_delete_success">பகுப்பு வெற்றிகரமாக நீக்கப்பட்டது</string>
+    <string name="category_delete_error">பகுப்பை நீக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="delete_category_sheet_title">பகுப்பை நீக்கவா?</string>
+    <string name="delete_category_sheet_subtitle"><![CDATA[இந்த பகுப்பை நிச்சயமாக நீக்க விரும்புகிறீர்களா?<br/><br/><b>இணைக்கப்பட்ட பரிவர்த்தனைகள் பகுப்பற்றதாக மாறும்.</b> பரிவர்த்தனை வரலாறு நீக்கப்படாது.<br/><br/><b>இந்தச் செயலை மீட்டெடுக்க முடியாது.</b>]]></string>
+
+    <string name="no_matching_item_found">பொருந்தும் உருப்படிகள் எதுவும் காணப்படவில்லை</string>
+
+    <!-- payment methods -->
+    <string name="payment_method">செலுத்தல் முறை</string>
+    <string name="payment_methods">செலுத்தல் முறைகள்</string>
+    <string name="payment_method_types">செலுத்தல் முறை வகைகள்</string>
+    <string name="add_payment_method">செலுத்தல் முறையைச் சேர்</string>
+    <string name="edit_payment_method">செலுத்தல் முறையைத் திருத்து</string>
+    <string name="cash_payment_method_helper">ரொக்கக் கொடுப்பனவுகளுக்கு கூடுதல் விவரங்கள் எதுவும் தேவையில்லை.</string>
+    <string name="card_holder_name">கார்டு உரிமையாளர் பெயர்</string>
+    <string name="card_nickname_empty_error">தயவுசெய்து கார்டு புனைப்பெயரை உள்ளிடவும்.</string>
+    <string name="enter_card_holder_name">கார்டு உரிமையாளர் பெயர்</string>
+    <string name="card_last_4_digits">கடைசி 4 இலக்கங்கள்</string>
+    <string name="card_number_empty_error">கார்டின் கடைசி 4 இலக்கங்களை உள்ளிடவும்.</string>
+    <string name="enter_card_last_4_digits">கடைசி 4 இலக்கங்கள்</string>
+    <string name="card_number_invalid_error">சரியாக 4 இலக்கங்களை உள்ளிடவும்.</string>
+    <string name="bank_account_name">கணக்கு பெயர்</string>
+    <string name="enter_bank_account_name_empty_error">தயவுசெய்து கணக்கு பெயரை உள்ளிடவும்.</string>
+    <string name="enter_bank_account_number_invalid_error">சரியாக 6 இலக்கங்களை உள்ளிடவும்.</string>
+    <string name="enter_bank_account_name">கணக்கு பெயர்</string>
+    <string name="bank_account_last_6_digits">வங்கி கணக்கு எண்ணின் கடைசி 6 இலக்கங்கள்</string>
+    <string name="bank_account_last_6_digits_empty_error">கணக்கு எண்ணின் கடைசி 6 இலக்கங்களை உள்ளிடவும்.</string>
+    <string name="enter_bank_account_last_6_digits">கடைசி 6 இலக்கங்கள்</string>
+    <string name="upi_provider_name">UPI செயலி பெயர் (எ.கா., Google Pay)</string>
+    <string name="upi_provider_empty_error">UPI செயலி பெயரை உள்ளிடவும்.</string>
+    <string name="enter_upi_provider_name">UPI செயலி பெயர்</string>
+    <string name="upi_id">UPI ஐடி</string>
+    <string name="upi_id_empty_error">UPI ஐடியை உள்ளிடவும்.</string>
+    <string name="enter_upi_id">UPI ஐடி</string>
+    <string name="wallet_provider_name">வாலட் செயலி பெயர் (எ.கா., Paytm)</string>
+    <string name="wallet_provider_empty_error">வாலட் செயலி பெயரை உள்ளிடவும்.</string>
+    <string name="enter_wallet_provider_name">வாலட் செயலி பெயர்</string>
+    <string name="loading_payment_methods_title">செலுத்தல் முறைகள் ஏற்றப்படுகின்றன…</string>
+    <string name="loading_payment_methods_subtitle">தயவுசெய்து சிறிது நேரம் காத்திருக்கவும்.</string>
+    <string name="error_loading_payment_methods_title">செலுத்தல் முறைகளை ஏற்ற முடியவில்லை</string>
+    <string name="error_loading_payment_methods_subtitle">செலுத்தல் முறைகளை ஏற்ற முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="empty_payment_methods_title">இதுவரை செலுத்தல் முறைகள் எதுவும் இல்லை</string>
+    <string name="empty_payment_methods_subtitle">செலவுகளைக் கண்காணிக்க செலுத்தல் முறையைச் சேர்க்கவும்.</string>
+    <string name="loading_payment_method_title">செலுத்தல் முறை விவரங்கள் ஏற்றப்படுகின்றன…</string>
+    <string name="loading_payment_method_subtitle">தயவுசெய்து சிறிது நேரம் காத்திருக்கவும்.</string>
+    <string name="error_loading_payment_method_title">செலுத்தல் முறை விவரங்களை ஏற்ற முடியவில்லை</string>
+    <string name="payment_method_deleted_success">செலுத்தல் முறை வெற்றிகரமாக நீக்கப்பட்டது</string>
+    <string name="payment_method_deleted_failure">செலுத்தல் முறையை நீக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="payment_method_detail_failed">செலுத்தல் முறை விவரங்களை ஏற்ற முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="payment_method_creation_success">செலுத்தல் முறை வெற்றிகரமாக உருவாக்கப்பட்டது</string>
+    <string name="payment_method_creation_failed">செலுத்தல் முறையை உருவாக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="payment_method_update_success">செலுத்தல் முறை வெற்றிகரமாக புதுப்பிக்கப்பட்டது</string>
+    <string name="payment_method_update_failed">செலுத்தல் முறையைப் புதுப்பிக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="credit_card_number_display_value">•••• •••• •••• %s</string>
+    <string name="credit_card_empty_suffix">••••</string>
+    <string name="bank_account_number_display_value">A/C •••••• %s</string>
+    <string name="bank_account_number_empty_suffix">••••••</string>
+    <string name="delete_payment_method_sheet_title">செலுத்தல் முறையை நீக்கவா?</string>
+    <string name="delete_payment_method_sheet_subtitle"><![CDATA[இந்த செலுத்தல் முறையை நிச்சயமாக நீக்க விரும்புகிறீர்களா?<br/><br/><b>இதனுடன் இணைக்கப்பட்ட பரிவர்த்தனைகள் செலுத்தல் முறை விவரங்களை இழக்கும்.</b><br/><br/><b>இந்தச் செயலை மீட்டெடுக்க முடியாது.</b>]]></string>
+
+    <!-- profile -->
+    <string name="profile">சுயவிவரம்</string>
+    <string name="account">கணக்கு</string>
+    <string name="change_password_title">கடவுச்சொல்லை மாற்று</string>
+    <string name="change_password_subtitle">தற்போதைய கடவுச்சொல்லை உள்ளிட்டு புதிய பாதுகாப்பான கடவுச்சொல்லைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="current_password">தற்போதைய கடவுச்சொல்</string>
+    <string name="new_password">புதிய கடவுச்சொல்</string>
+    <string name="confirm_new_password">புதிய கடவுச்சொல்லை உறுதிப்படுத்து</string>
+    <string name="update_password">கடவுச்சொல்லைப் புதுப்பி</string>
+    <string name="password_updated_success">கடவுச்சொல் வெற்றிகரமாக புதுப்பிக்கப்பட்டது</string>
+    <string name="password_updated_failed">கடவுச்சொல்லைப் புதுப்பிக்க முடியவில்லை</string>
+    <string name="enter_all_fields">அனைத்து கடவுச்சொல் புலங்களையும் நிரப்பவும்</string>
+    <string name="preference">விருப்பத்தேர்வு</string>
+    <string name="smart_features">ஸ்மார்ட் அம்சங்கள்</string>
+    <string name="appearance">தோற்றம்</string>
+    <string name="security">பாதுகாப்பு</string>
+    <string name="app_lock">செயலி பூட்டு</string>
+    <string name="app_lock_description">செயலியைத் திறக்க PIN அல்லது பயோமெட்ரிக் அங்கீகாரம் தேவைப்படும்</string>
+    <string name="auto_lock">தானியங்கி பூட்டு</string>
+    <string name="select_auto_lock_time">தானியங்கி பூட்டு நேரத்தைத் தேர்ந்தெடு</string>
+    <string name="help_and_support">உதவி மற்றும் ஆதரவு</string>
+    <string name="about_trackit">TrackIt பற்றி</string>
+    <string name="logout">வெளியேறு</string>
+
+    <!-- preference / financial settings -->
+    <string name="currency">நாணயம்</string>
+    <string name="home_screen">முகப்புத் திரை</string>
+    <string name="default_transaction_type">இயல்புநிலை பரிவர்த்தனை வகை</string>
+    <string name="default_category">இயல்புநிலை பகுப்பு</string>
+    <string name="default_payment_method">இயல்புநிலை செலுத்தல் முறை</string>
+    <string name="date_format">தேதி வடிவம்</string>
+
+    <!-- transactions -->
+    <string name="loading_transaction_details_title">பரிவர்த்தனை விவரங்கள் ஏற்றப்படுகின்றன…</string>
+    <string name="loading_transaction_details_subtitle">தயவுசெய்து சிறிது நேரம் காத்திருக்கவும்.</string>
+    <string name="error_loading_transaction_details_title">பரிவர்த்தனை விவரங்களை ஏற்ற முடியவில்லை</string>
+    <string name="transaction_details">பரிவர்த்தனை விவரங்கள்</string>
+    <string name="edit_transaction">பரிவர்த்தனையைத் திருத்து</string>
+    <string name="update_transaction">பரிவர்த்தனையைப் புதுப்பி</string>
+    <string name="select_category">ஒரு பகுப்பைத் தேர்ந்தெடு</string>
+    <string name="select_payment_method">ஒரு செலுத்தல் முறையைத் தேர்ந்தெடு</string>
+    <string name="delete_transaction_title">பரிவர்த்தனையை நீக்கவா?</string>
+    <string name="delete_transaction_confirmation_message"><![CDATA[இந்த பரிவர்த்தனையை நிச்சயமாக நீக்க விரும்புகிறீர்களா?<br/><br/><b>இந்தச் செயலை மீட்டெடுக்க முடியாது.</b>]]></string>
+    <string name="merchant_name">வணிகர் பெயர்</string>
+    <string name="merchant_or_payee_name">வணிகர் அல்லது பெறுநர் பெயர்</string>
+    <string name="details_optional">குறிப்புகள் (விருப்பத்தேர்வு)</string>
+    <string name="details_placeholder">குறிப்புகள் அல்லது விவரங்களைச் சேர்க்கவும்</string>
+    <string name="add_transaction">பரிவர்த்தனையைச் சேர்</string>
+    <string name="loading_transactions_title">பரிவர்த்தனைகள் ஏற்றப்படுகின்றன…</string>
+    <string name="loading_transactions_subtitle">தயவுசெய்து சிறிது நேரம் காத்திருக்கவும்.</string>
+    <string name="error_loading_transactions_title">பரிவர்த்தனைகளை ஏற்ற முடியவில்லை</string>
+    <string name="error_loading_transactions_subtitle">பரிவர்த்தனைகளை ஏற்ற முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="error_filter_date_invalid">தொடங்கும் தேதி முடிவு தேதிக்கு பின் இருக்கக்கூடாது.</string>
+    <string name="error_filter_amount_invalid">குறைந்தபட்ச தொகை அதிகபட்ச தொகையை விட அதிகமாக இருக்கக்கூடாது.</string>
+    <string name="transaction_creation_success">பரிவர்த்தனை வெற்றிகரமாக உருவாக்கப்பட்டது</string>
+    <string name="transaction_creation_failed">பரிவர்த்தனையை உருவாக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="transaction_update_success">பரிவர்த்தனை வெற்றிகரமாக புதுப்பிக்கப்பட்டது</string>
+    <string name="transaction_update_failed">பரிவர்த்தனையைப் புதுப்பிக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="transaction_delete_success">பரிவர்த்தனை வெற்றிகரமாக நீக்கப்பட்டது</string>
+    <string name="transaction_delete_failed">பரிவர்த்தனையை நீக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="error_transaction_load">பரிவர்த்தனையை ஏற்ற முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="loading_transaction_meta">ஏற்றுகிறது…</string>
+    <string name="error_transaction_meta_to_create">பரிவர்த்தனை உருவாக்கத் தேவையான தரவை ஏற்ற முடியவில்லை.</string>
+    <string name="error_transaction_meta_to_update">பரிவர்த்தனை புதுப்பிக்கத் தேவையான தரவை ஏற்ற முடியவில்லை.</string>
+    <string name="no_transaction_found">பரிவர்த்தனை காணப்படவில்லை.</string>
+
+    <!-- Insight -->
+    <string name="insight">பகுப்பாய்வு</string>
+    <string name="total_expense">மொத்த செலவுகள்</string>
+    <string name="empty_expense_data">இந்த காலப்பகுதிக்கு எந்தச் செலவுகளும் பதிவாகவில்லை.</string>
+    <string name="top_categories">முதன்மை பகுப்புகள்</string>
+    <string name="empty_category_data">இந்த காலத்தில் எந்த பகுப்புகளும் பயன்படுத்தப்படவில்லை.</string>
+    <string name="cash_flow">பணப்புழக்கம்</string>
+    <string name="empty_cash_flow_data">இந்த காலத்திற்கு பணப்புழக்க தரவு எதுவும் இல்லை.</string>
+    <string name="top_spending">அதிக செலவு</string>
+    <string name="key_points">முக்கிய புள்ளிகள்</string>
+    <string name="weekly_spending_more_text"><![CDATA[கடந்த வாரத்தை விட <b>%1$.2f%%</b> அதிகமாக செலவிட்டுள்ளீர்கள்]]></string>
+    <string name="weekly_spending_less_text"><![CDATA[கடந்த வாரத்தை விட <b>%1$.2f%%</b> குறைவாக செலவிட்டுள்ளீர்கள்]]></string>
+    <string name="monthly_spending_more_text"><![CDATA[கடந்த மாதத்தை விட <b>%1$.2f%%</b> அதிகமாக செலவிட்டுள்ளீர்கள்]]></string>
+    <string name="monthly_spending_less_text"><![CDATA[கடந்த மாதத்தை விட <b>%1$.2f%%</b> குறைவாக செலவிட்டுள்ளீர்கள்]]></string>
+    <string name="yearly_spending_more_text"><![CDATA[கடந்த ஆண்டை விட <b>%1$.2f%%</b> அதிகமாக செலவிட்டுள்ளீர்கள்]]></string>
+    <string name="yearly_spending_less_text"><![CDATA[கடந்த ஆண்டை விட <b>%1$.2f%%</b> குறைவாக செலவிட்டுள்ளீர்கள்]]></string>
+    <string name="previous_period">முந்தைய காலம்</string>
+    <string name="next_period">அடுத்த காலம்</string>
+    <string name="loading_insight_data_title">பகுப்பாய்வு ஏற்றப்படுகிறது…</string>
+    <string name="loading_insight_data_subtitle">தயவுசெய்து சிறிது நேரம் காத்திருக்கவும்.</string>
+    <string name="error_loading_insight_data_title">பகுப்பாய்வை ஏற்ற முடியவில்லை</string>
+    <string name="error_loading_insight_data_subtitle">பகுப்பாய்வை ஏற்ற முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+
+    <!-- Tags -->
+    <string name="tags">டேகுகள்</string>
+    <string name="all_tags">அனைத்து டேகுகளும்</string>
+    <string name="error_empty_tag">தயவுசெய்து டேக் பெயரை உள்ளிடவும்.</string>
+    <string name="create_new_tag">புதிய டேக் உருவாக்கு</string>
+    <string name="fetching_tags_title">டேகுகள் ஏற்றப்படுகின்றன…</string>
+    <string name="fetching_tags_subtitle">தயவுசெய்து சிறிது நேரம் காத்திருக்கவும்.</string>
+    <string name="error_loading_tags_title">டேகுகளை ஏற்ற முடியவில்லை</string>
+    <string name="error_loading_tags_subtitle">டேகுகளை ஏற்ற முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="empty_tags_title">இதுவரை டேகுகள் எதுவும் இல்லை</string>
+    <string name="empty_tags_subtitle">பரிவர்த்தனைகளை வகைப்படுத்த டேகுகளை உருவாக்கவும்.</string>
+    <string name="no_tags_found">பொருந்தும் டேக் எதுவும் காணப்படவில்லை</string>
+    <string name="search_tags">டேகுகளைத் தேடு…</string>
+    <string name="enter_tag_name_placeholder">டேக் பெயர்</string>
+    <string name="tag_created_success">டேக் வெற்றிகரமாக உருவாக்கப்பட்டது</string>
+    <string name="tag_created_failed">டேக்கை உருவாக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="tag_deleted_success">டேக் வெற்றிகரமாக நீக்கப்பட்டது</string>
+    <string name="tag_deleted_failed">டேக்கை நீக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="tag_updated_success">டேக் வெற்றிகரமாக புதுப்பிக்கப்பட்டது</string>
+    <string name="tag_updated_failed">டேக்கைப் புதுப்பிக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="edit_tag">டேக்கைத் திருத்து</string>
+    <string name="delete_tag_sheet_title">டேக்கை நீக்கவா?</string>
+    <string name="delete_tag_sheet_subtitle"><![CDATA[இந்த டேக்கை நிச்சயமாக நீக்க விரும்புகிறீர்களா?<br/><br/><b>இந்தச் செயலை மீட்டெடுக்க முடியாது.</b>]]></string>
+
+    <!-- Budget -->
+    <string name="budget">பட்ஜெட்</string>
+    <string name="budgets">பட்ஜெட்டுகள்</string>
+    <string name="create_budget">பட்ஜெட்டை உருவாக்கு</string>
+    <string name="update_budget">பட்ஜெட்டைப் புதுப்பி</string>
+    <string name="budget_name">பட்ஜெட் பெயர்</string>
+    <string name="budget_amount">பட்ஜெட் தொகை</string>
+    <string name="budget_start_date">தொடங்கும் தேதி</string>
+    <string name="budget_end_date">முடிவடையும் தேதி</string>
+    <string name="budget_name_placeholder">பட்ஜெட் பெயர்</string>
+    <string name="budget_amount_placeholder">தொகை</string>
+    <string name="text_all_expenses">அனைத்து செலவுகளும்</string>
+    <string name="text_of">இல்</string>
+    <string name="text_budget_metadata_load_failed">பட்ஜெட்டுக்கு தேவையான தரவை ஏற்ற முடியவில்லை.</string>
+    <string name="text_budget_created_successfully">பட்ஜெட் வெற்றிகரமாக உருவாக்கப்பட்டது</string>
+    <string name="text_budget_updated_successfully">பட்ஜெட் வெற்றிகரமாக புதுப்பிக்கப்பட்டது</string>
+    <string name="text_budget_deleted_successfully">பட்ஜெட் வெற்றிகரமாக நீக்கப்பட்டது</string>
+    <string name="text_budget_creation_failed">பட்ஜெட்டை உருவாக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="text_budget_update_failed">பட்ஜெட்டைப் புதுப்பிக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="text_budget_delete_failed">பட்ஜெட்டை நீக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="err_budget_name_cannot_empty">தயவுசெய்து பட்ஜெட் பெயரை உள்ளிடவும்.</string>
+    <string name="err_budget_amount_cannot_empty">தயவுசெய்து பட்ஜெட் தொகையை உள்ளிடவும்.</string>
+    <string name="err_budget_amount_invalid">பட்ஜெட் தொகை 0 ஐ விட அதிகமாக இருக்க வேண்டும்.</string>
+    <string name="err_budget_start_date_invalid">தொடங்கும் தேதியைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="err_budget_end_date_invalid">முடிவடையும் தேதியைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="err_budget_failed_to_load">பட்ஜெட் விவரங்களை ஏற்ற முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="delete_budget_sheet_title">பட்ஜெட்டை நீக்கவா?</string>
+    <string name="delete_budget_sheet_subtitle"><![CDATA[இந்த பட்ஜெட்டை நிச்சயமாக நீக்க விரும்புகிறீர்களா?<br/><br/><b>இணைக்கப்பட்ட பரிவர்த்தனைகள் பகுப்பற்றதாக மாறும்.</b> பரிவர்த்தனை வரலாறு நீக்கப்படாது.<br/><br/><b>இந்தச் செயலை மீட்டெடுக்க முடியாது.</b>]]></string>
+
+    <string name="loading_budgets_title">பட்ஜெட்டுகள் ஏற்றப்படுகின்றன…</string>
+    <string name="loading_budgets_subtitle">தயவுசெய்து சிறிது நேரம் காத்திருக்கவும்.</string>
+    <string name="error_loading_budgets_title">பட்ஜெட்டுகளை ஏற்ற முடியவில்லை</string>
+    <string name="error_loading_budgets_subtitle">பட்ஜெட்டுகளை ஏற்ற முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="empty_budgets_title">இதுவரை பட்ஜெட் எதுவும் இல்லை</string>
+    <string name="empty_budgets_subtitle">செலவு வரம்புகளை நிர்ணயிக்க பட்ஜெட்டுகளை உருவாக்கவும்.</string>
+    <string name="active_budgets">செயலில் உள்ள பட்ஜெட்டுகள்</string>
+    <string name="upcoming_budgets">வரவிருக்கும் பட்ஜெட்டுகள்</string>
+    <string name="previous_budgets">முந்தைய பட்ஜெட்டுகள்</string>
+
+    <!-- Settings -->
+    <string name="settings_language">மொழி</string>
+    <string name="settings_currency">நாணயம்</string>
+    <string name="settings_date_format">தேதி வடிவம்</string>
+    <string name="settings_theme">தீம்</string>
+    <string name="settings_theme_light">லைட்</string>
+    <string name="settings_theme_dark">டார்க்</string>
+    <string name="settings_theme_system">சிஸ்டம் இயல்புநிலை</string>
+
+    <!-- connectivity & error strings -->
+    <string name="net_no_internet">இணைய இணைப்பு இல்லை. நெட்வொர்க்கைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="net_connection_unstable">இணைப்பு நிலையற்றதாக உள்ளது…</string>
+    <string name="net_back_online">மீண்டும் இணையத்தில்</string>
+    <string name="error_request_timed_out">கோரிக்கை நேரம் முடிந்தது. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="error_server_unreachable">சேவையகத்துடன் இணைக்க முடியவில்லை. பின்னர் மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="error_session_expired">அமர்வு காலாவதியானது</string>
+    <string name="error_access_denied">அணுகல் மறுக்கப்பட்டது</string>
+    <string name="error_resource_not_found">வளம் காணப்படவில்லை</string>
+    <string name="error_too_many_requests">அதிகமான கோரிக்கைகள்</string>
+    <string name="error_client_error">கோரிக்கையில் ஏதோ தவறு நடந்துள்ளது</string>
+    <string name="error_server_error">சேவையகப் பிழை (%1$d)</string>
+    <string name="error_data_error">தரவை செயலாக்க முடியவில்லை</string>
+    <string name="error_unexpected_error">ஏதோ தவறாகிவிட்டது</string>
+    <string name="error_default_unexpected_message">ஏதோ தவறாகிவிட்டது. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="error_hint_check_connection">உங்கள் வைஃபை அல்லது மொபைல் டேட்டாவைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="error_hint_check_signal">சிக்னல் வலிமையைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="error_hint_server_unreachable">இணைப்பதில் சிக்கல் உள்ளது. சிறிது நேரம் கழித்து மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="error_hint_login_again">தொடர மீண்டும் உள்நுழையவும்.</string>
+    <string name="error_hint_wait_moment">மீண்டும் முயலும் முன் சிறிது நேரம் காத்திருக்கவும்.</string>
+    <string name="error_hint_check_inputs">உள்ளீடுகளைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="error_hint_contact_support">சிக்கல் நீடித்தால், ஆதரவைத் தொடர்பு கொள்ளவும்.</string>
+    <string name="error_hint_update_app">செயலியைப் புதுப்பித்து மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="error_hint_try_again">மீண்டும் முயற்சிக்கவும்.</string>
+
+    <!-- Currencies -->
+    <string name="currency_usd_symbol">$</string>
+    <string name="currency_euro_symbol">€</string>
+    <string name="currency_gbp_symbol">£</string>
+    <string name="currency_jpy_symbol">¥</string>
+    <string name="currency_inr_symbol">₹</string>
+
+    <!-- Timezones -->
+    <string name="timezone_utc">ஒருங்கிணைக்கப்பட்ட உலகளாவிய நேரம் (UTC)</string>
+    <string name="timezone_est">கிழக்கு நிலையான நேரம் (EST)</string>
+    <string name="timezone_cst">மத்திய நிலையான நேரம் (CST)</string>
+    <string name="timezone_mst">மலை நிலையான நேரம் (MST)</string>
+    <string name="timezone_pst">பசிபிக் நிலையான நேரம் (PST)</string>
+    <string name="timezone_gmt">கிரீன்விச் சராசரி நேரம் (GMT)</string>
+    <string name="timezone_cet">மத்திய ஐரோப்பிய நேரம் (CET)</string>
+    <string name="timezone_jst">ஜப்பான் நிலையான நேரம் (JST)</string>
+    <string name="timezone_ist">இந்திய நிலையான நேரம் (IST)</string>
+
+    <string name="timezone_est_offset">-05:00</string>
+    <string name="timezone_cst_offset">-06:00</string>
+    <string name="timezone_mst_offset">-07:00</string>
+    <string name="timezone_pst_offset">-08:00</string>
+    <string name="timezone_gmt_offset">+00:00</string>
+    <string name="timezone_cet_offset">+01:00</string>
+    <string name="timezone_jst_offset">+09:00</string>
+    <string name="timezone_ist_offset">+05:30</string>
+
+    <!-- Languages -->
+    <string name="language_english">ஆங்கிலம்</string>
+    <string name="language_spanish">ஸ்பானிஷ்</string>
+    <string name="language_french">பிரெஞ்சு</string>
+    <string name="language_german">ஜெர்மன்</string>
+    <string name="language_chinese">சீனம்</string>
+    <string name="language_japanese">ஜப்பானிய</string>
+    <string name="language_hindi">ஹிந்தி</string>
+
+    <!-- Date Formats -->
+    <string name="date_format_dd_mm_yyyy">dd/MM/yyyy</string>
+    <string name="date_format_mm_dd_yyyy">MM/dd/yyyy</string>
+    <string name="date_format_yyyy_mm_dd">yyyy/MM/dd</string>
+    <string name="date_format_dd_mmm_yyyy">dd MMM yyyy</string>
+    <string name="date_format_mmm_dd_comma_yyyy">MMM dd, yyyy</string>
+
+    <string name="exit_application_title">TrackIt இலிருந்து வெளியேறவா?</string>
+    <string name="exit_application_subtitle"><![CDATA[TrackIt ஐ நிச்சயமாக மூட விரும்புகிறீர்களா?]]></string>
+
+    <string name="failed_to_load_data">தரவை ஏற்ற முடியவில்லை</string>
+    <string name="preference_updated_successfully">விருப்பத்தேர்வு வெற்றிகரமாக புதுப்பிக்கப்பட்டது</string>
+    <string name="failed_to_update_preference">விருப்பத்தேர்வைப் புதுப்பிக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+
+    <!-- Help & Support -->
+    <string name="help_and_support_title">உதவி மற்றும் ஆதரவு</string>
+    <string name="faqs_title">அடிக்கடி கேட்கப்படும் கேள்விகள்</string>
+    <string name="faqs_subtitle">பொதுவான கேள்விகளுக்கான பதில்களைக் கண்டறியவும்</string>
+    <string name="contact_support_title">ஆதரவைத் தொடர்பு கொள்ளவும்</string>
+    <string name="contact_support_subtitle">எங்கள் குழுவைத் தொடர்பு கொள்ளவும்</string>
+    <string name="report_problem_title">சிக்கலைப் புகாரளிக்கவும்</string>
+    <string name="report_problem_subtitle">ஏதேனும் வேலை செய்யவில்லை என்றால் தெரிவிக்கவும்</string>
+    <string name="suggest_feature_title">அம்சத்தைப் பரிந்துரைக்கவும்</string>
+    <string name="suggest_feature_subtitle">உங்கள் யோசனைகளைப் பகிர்ந்து கொள்ளவும்</string>
+    <string name="rate_app_title">செயலியை மதிப்பிடவும்</string>
+    <string name="rate_app_subtitle">TrackIt பிடித்துள்ளதா? மதிப்பீட்டை விடுங்கள்.</string>
+    <string name="privacy_policy">தனியுரிமைக் கொள்கை</string>
+    <string name="terms_of_service">சேவை விதிமுறைகள்</string>
+
+    <!-- About TrackIt -->
+    <string name="about_overview_content">TrackIt என்பது செலவுகளைக் கண்காணிக்கவும், பட்ஜெட்டுகளை நிர்வகிக்கவும், தனிப்பயன் பகுப்புகள் மற்றும் டேகுகள் மூலம் பரிவர்த்தனைகளை ஒழுங்கமைக்கவும் உதவும் நவீன நிதி மேலாண்மை செயலியாகும்.</string>
+    <string name="about_visit_website">இணையதளத்தைப் பார்வையிடவும்</string>
+    <string name="about_visit_website_subtitle">திட்ட களஞ்சியத்தையும் சமீபத்திய புதுப்பிப்புகளையும் ஆராயுங்கள்</string>
+    <string name="about_privacy_policy_subtitle">எங்கள் தனியுரிமை உறுதிப்பாட்டைப் படியுங்கள்</string>
+    <string name="about_terms_of_service_subtitle">எங்கள் விதிமுறைகள் மற்றும் நிபந்தனைகளை மதிப்பாய்வு செய்யவும்</string>
+    <string name="about_share_app">செயலியைப் பகிரவும்</string>
+    <string name="about_share_app_subtitle">நண்பர்கள் மற்றும் குடும்பத்தினருடன் TrackIt ஐப் பகிரவும்</string>
+    <string name="about_developer_title">பாரஸ் ஜெயின் உருவாக்கினார் ❤️ உடன்</string>
+
+    <!-- FAQ -->
+    <string name="faq_title">அடிக்கடி கேட்கப்படும் கேள்விகள்</string>
+    <string name="faq_search_placeholder">கேள்விகளைத் தேடு…</string>
+    <string name="faq_empty_title">பொருந்தும் கேள்விகள் எதுவும் காணப்படவில்லை</string>
+    <string name="faq_empty_subtitle">வேறு முக்கிய வார்த்தைகளுடன் தேட முயற்சிக்கவும்.</string>
+
+    <!-- FAQ Categories -->
+    <string name="faq_category_all">அனைத்தும்</string>
+    <string name="faq_category_general">பொதுவானவை</string>
+    <string name="faq_category_transactions">பரிவர்த்தனைகள்</string>
+    <string name="faq_category_budgets">பட்ஜெட்டுகள் &amp; இலக்குகள்</string>
+    <string name="faq_category_account">கணக்கு &amp; பாதுகாப்பு</string>
+
+    <!-- FAQ Questions &amp; Answers -->
+    <string name="faq_q_what_is_trackit">TrackIt என்றால் என்ன?</string>
+    <string name="faq_a_what_is_trackit">TrackIt உங்கள் செலவுகளைக் கண்காணிக்கவும், பட்ஜெட்டுகளை நிர்வகிக்கவும், பரிவர்த்தனைகளை ஒழுங்கமைக்கவும் உதவுகிறது.</string>
+
+    <string name="faq_q_is_trackit_free">TrackIt இலவசமானதா?</string>
+    <string name="faq_a_is_trackit_free">ஆம். செலவு கண்காணிப்பு, பகுப்பு மேலாண்மை மற்றும் பட்ஜெட் உருவாக்கம் இலவசம்.</string>
+
+    <string name="faq_q_add_transaction">புதிய பரிவர்த்தனையை எப்படி சேர்ப்பது?</string>
+    <string name="faq_a_add_transaction">பிளஸ் (+) பொத்தானைத் தட்டவும். தொகையை உள்ளிட்டு, பகுப்பு மற்றும் செலுத்தல் முறையைத் தேர்ந்தெடுத்து சேமிக்கவும்.</string>
+
+    <string name="faq_q_edit_delete_transaction">பரிவர்த்தனையை எவ்வாறு திருத்துவது அல்லது நீக்குவது?</string>
+    <string name="faq_a_edit_delete_transaction">பரிவர்த்தனையைத் தட்டி, மேல் பட்டியில் உள்ள திருத்து அல்லது நீக்கு பொத்தான்களைப் பயன்படுத்தவும்.</string>
+
+    <string name="faq_q_filter_transactions">பரிவர்த்தனைகளை எவ்வாறு வடிகட்டுவது?</string>
+    <string name="faq_a_filter_transactions">வடிகட்டி ஐகானைத் தட்டி, தேதி வரம்பு, தொகை அல்லது பகுப்புகள் மூலம் வடிகட்டவும்.</string>
+
+    <string name="faq_q_create_budget">பட்ஜெட் எவ்வாறு செயல்படுகிறது?</string>
+    <string name="faq_a_create_budget">கணக்கு > பட்ஜெட்டுகள் சென்று பட்ஜெட்டை உருவாக்கு என்பதைத் தட்டவும்.</string>
+
+    <string name="faq_q_custom_categories">தனிப்பயன் பகுப்புகளை உருவாக்க முடியுமா?</string>
+    <string name="faq_a_custom_categories">ஆம். கணக்கு > பகுப்புகள் என்பதற்குச் சென்று பகுப்புகளை உருவாக்கலாம்.</string>
+
+    <string name="faq_q_data_security">எனது நிதித் தரவு பாதுகாப்பானதா?</string>
+    <string name="faq_a_data_security">TrackIt உங்கள் நிதித் தரவைப் பாதுகாக்க வடிவமைக்கப்பட்டுள்ளது.</string>
+
+    <string name="faq_q_change_currency">நாணயம் அல்லது தேதி வடிவத்தை எவ்வாறு மாற்றுவது?</string>
+    <string name="faq_a_change_currency">கணக்கு > விருப்பத்தேர்வுகள் என்பதற்குச் சென்று மாற்றலாம்.</string>
+
+    <string name="faq_q_dark_mode">TrackIt டார்க் மோடை ஆதரிக்கிறதா?</string>
+    <string name="faq_a_dark_mode">ஆம். கணக்கு > தோற்றம் சென்று தேர்ந்தெடுக்கலாம்.</string>
+
+    <string name="unlock_trackit">TrackIt ஐ பூட்டுநீக்கு</string>
+    <string name="device_auth_failed">அங்கீகாரம் தோல்வியடைந்தது. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="device_lock_verification">சாதன பூட்டு சரிபார்ப்பு</string>
+    <string name="device_lock_subtitle">சாதன பூட்டைப் பயன்படுத்தி அங்கீகரிக்கவும்</string>
+    <string name="no_device_screen_lock">இந்த சாதனத்தில் திரை பூட்டு அமைக்கப்படவில்லை.</string>
+    <string name="no_activity_found">செயல்பாடு எதுவும் காணப்படவில்லை.</string>
+    <string name="device_authentication">சாதன அங்கீகாரம்</string>
+    <string name="device_authentication_description">உங்கள் தொலைபேசியின் திரை பூட்டைப் பயன்படுத்துகிறது.</string>
+    <string name="test_device_lock">சாதன பூட்டைச் சோதிக்கவும்</string>
+    <string name="device_lock_successful">சாதன பூட்டு சரிபார்ப்பு வெற்றி</string>
+    <string name="logout_confirmation_title">TrackIt இலிருந்து வெளியேறவா?</string>
+    <string name="logout_confirmation_subtitle"><![CDATA[நிச்சயமாக வெளியேற விரும்புகிறீர்களா?]]></string>
+    <string name="app_is_locked">செயலி பூட்டப்பட்டுள்ளது</string>
+    <string name="please_authenticate_to_continue">தொடர அங்கீகரிக்கவும்</string>
+    <string name="unlock">பூட்டுநீக்கு</string>
+
+    <string name="share_app_subject">TrackIt - செலவு கண்காணிப்பான்</string>
+    <string name="share_app_text">TrackIt செயபியைப் பாருங்கள்! சிறந்த நிதி மேலாண்மை செயலி. இப்போது பதிவிறக்கவும்.</string>
+    <string name="share_app_chooser_title">TrackIt ஐப் பகிரவும்</string>
+
+</resources>
