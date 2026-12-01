@@ -11,9 +11,6 @@ app/build
 /.kotlin/
 /.idea
 
-# Firebase / Secrets
-**/google-services.json
-
 # Keystores & Signing Keys
 *.jks
 *.keystore
