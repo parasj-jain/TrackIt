@@ -17,7 +17,7 @@ A personal finance companion for recording income and expenses, organizing trans
 
 <br />
 
-[![Android CI](https://github.com/parasj-jain/Expense-Android/actions/workflows/android.yml/badge.svg)](https://github.com/parasj-jain/Expense-Android/actions/workflows/android.yml)
+[![Android CI](https://github.com/parasj-jain/TrackIt/actions/workflows/android.yml/badge.svg)](https://github.com/parasj-jain/TrackIt/actions/workflows/android.yml)
 [![Kotlin](https://img.shields.io/badge/Kotlin-Android-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Min SDK](https://img.shields.io/badge/Min%20SDK-26-brightgreen)](https://developer.android.com/about/versions/oreo)
