@@ -1,0 +1,557 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">TrackIt</string>
+    <string name="app_tagline"><![CDATA[Track expenses. <b>Save more.</b><br/>Achieve your goals.]]></string>
+
+    <!-- common -->
+    <string name="get_started">Get started</string>
+    <string name="close">Close</string>
+    <string name="verified">Verified</string>
+    <string name="not_verified">Not verified</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="capital_or">OR</string>
+    <string name="next">Next</string>
+    <string name="see_all">See all</string>
+    <string name="create">Create</string>
+    <string name="type">Type</string>
+    <string name="save">Save changes</string>
+    <string name="select_type">Select type</string>
+    <string name="expense">Expense</string>
+    <string name="income">Income</string>
+    <string name="transactions">Transactions</string>
+    <string name="amount">Amount</string>
+    <string name="clear">Clear</string>
+    <string name="clear_filter">Clear filters</string>
+    <string name="more_tags_format">… %1$d more</string>
+    <string name="min">Minimum</string>
+    <string name="max">Maximum</string>
+    <string name="filter">Filters</string>
+    <string name="reset">Reset</string>
+    <string name="apply_filter">Apply filters</string>
+    <string name="date_range">Date range</string>
+    <string name="from">From</string>
+    <string name="to">To</string>
+    <string name="amount_range">Amount range</string>
+    <string name="all">All</string>
+    <string name="all_categories">All categories</string>
+    <string name="all_payment_methods">All payment methods</string>
+    <string name="select_date">Select date</string>
+    <string name="cancel">Cancel</string>
+    <string name="exit">Exit</string>
+    <string name="date">Date</string>
+    <string name="search">Search</string>
+    <string name="retry">Try again</string>
+    <string name="loading">Loading…</string>
+    <string name="loading_subtitle">Please wait a moment.</string>
+    <string name="credit_card_type">Credit card</string>
+    <string name="debit_card_type">Debit card</string>
+    <string name="bank_account_type">Bank account</string>
+    <string name="upi_type">UPI</string>
+    <string name="wallet_type">Wallet</string>
+    <string name="cash_type">Cash</string>
+    <string name="empty_transactions_title">No transactions yet</string>
+    <string name="empty_transactions_subtitle">No transactions have been added for this payment method yet.</string>
+    <string name="week">Week</string>
+    <string name="month">Month</string>
+    <string name="year">Year</string>
+    <string name="required_star">*</string>
+    <string name="error_name_cannot_empty">Name cannot be empty</string>
+    <string name="error_name_short">Name should be greater than 3 character</string>
+    <string name="error_name_long">Name should be less than 50 character</string>
+    <string name="error_email_cannot_empty">Email cannot be empty</string>
+    <string name="error_email_invalid">Email is invalid</string>
+    <string name="error_password_cannot_empty">Password cannot be empty</string>
+    <string name="error_password_short">Password should be greater than 6 characters</string>
+    <string name="error_password_long">Password should be less than 20 characters</string>
+    <string name="error_confirm_password_cannot_empty">Confirm password cannot be empty</string>
+    <string name="error_confirm_password_cannot_match">Confirm password should match new password</string>
+
+    <!-- error -->
+    <string name="common_error_title">We couldn\'t load your data</string>
+
+    <!-- login -->
+    <string name="login_screen_title">Welcome back</string>
+    <string name="login_screen_subtitle">Sign in to continue to your TrackIt account.</string>
+    <string name="email_placeholder">Email address</string>
+    <string name="password_placeholder">Password</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="login">Sign in</string>
+    <string name="login_with_google">Sign in with Google</string>
+    <string name="register_here">Don\'t have an account? Sign up</string>
+    <string name="login_successful">Signed in successfully</string>
+    <string name="login_failed">Unable to sign in. Please check your details and try again.</string>
+
+    <!-- forgot password -->
+    <string name="forgot_password_screen_title">Reset Password</string>
+    <string name="forgot_password_screen_subtitle">Enter your registered email address and we\'ll send you instructions to reset your password.</string>
+    <string name="forgot_password_send_button">Send Reset Link</string>
+    <string name="forgot_password_success_title">Check your inbox</string>
+    <string name="forgot_password_success_message">We\'ve sent password reset instructions to %1$s. Please check your email.</string>
+    <string name="forgot_password_resend_button">Resend Email</string>
+    <string name="back_to_login">Back to Sign in</string>
+    <string name="forgot_password_email_sent_toast">Password reset email sent successfully</string>
+    <string name="forgot_password_failed_toast">Failed to send password reset email. Please try again.</string>
+
+    <!-- register -->
+    <string name="register_screen_title">Create account</string>
+    <string name="register_screen_subtitle">Create your account to get started with TrackIt.</string>
+    <string name="full_name_placeholder">Full name</string>
+    <string name="create_password_placeholder">Create a password</string>
+    <string name="label_full_name">Full name</string>
+    <string name="label_email">Email address</string>
+    <string name="label_password">Password</string>
+    <string name="create_account">Create account</string>
+    <string name="register_with_google">Sign up with Google</string>
+    <string name="login_here">Already have an account? Sign in</string>
+    <string name="register_successful">Account created successfully</string>
+    <string name="register_failed">Unable to create your account. Please try again.</string>
+
+    <!-- onboarding -->
+    <string name="skip">Skip</string>
+    <string name="onboarding_title_1">Track your expenses</string>
+    <string name="onboarding_subtitle_1"><![CDATA[Easily track your expenses and understand <b>where your money goes</b>.]]></string>
+    <string name="onboarding_title_2">Set goals and save more</string>
+    <string name="onboarding_subtitle_2"><![CDATA[Set savings goals and manage your budget to achieve <b>financial freedom</b>.]]></string>
+    <string name="onboarding_title_3">Secure and private</string>
+    <string name="onboarding_subtitle_3"><![CDATA[Your data is protected with <b>end-to-end encryption</b>.]]></string>
+
+    <!-- Bottom Nav -->
+    <string name="bottom_nav_dashboard">Dashboard</string>
+    <string name="bottom_nav_transaction">Transactions</string>
+    <string name="bottom_nav_add">Add</string>
+    <string name="bottom_nav_insight">Insights</string>
+    <string name="bottom_nav_profile">Profile</string>
+
+    <!-- Dashboard -->
+    <string name="recent_transactions">Recent transactions</string>
+    <string name="month_balance"><![CDATA[<b>%s</b>]]></string>
+    <string name="card_total_income">Total income</string>
+    <string name="card_total_expense">Total expenses</string>
+    <string name="dashboard_error_subtitle">We couldn\'t load your dashboard. Please try again.</string>
+
+    <!-- categories -->
+    <string name="loading_categories_title">Loading categories…</string>
+    <string name="loading_categories_subtitle">Please wait a moment.</string>
+    <string name="error_loading_categories_title">Unable to load categories</string>
+    <string name="error_loading_categories_subtitle">We couldn\'t load your categories. Please try again.</string>
+    <string name="create_category">Create category</string>
+    <string name="category_name">Category name</string>
+    <string name="category_description">Category description</string>
+    <string name="category_type">Category type</string>
+    <string name="error_category_name_empty">Please enter a category name.</string>
+    <string name="error_category_description_empty">Please enter a category description.</string>
+    <string name="category">Category</string>
+    <string name="add_category">Add category</string>
+    <string name="categories">Categories</string>
+    <string name="fetching_category_details_title">Loading category details…</string>
+    <string name="fetching_category_details_subtitle">Please wait a moment.</string>
+    <string name="error_fetching_category_detail_title">Unable to load category details</string>
+    <string name="error_fetching_category_detail_subtitle">We couldn\'t load the category details. Please try again.</string>
+    <string name="category_details">Category details</string>
+    <string name="edit_category">Edit category</string>
+    <string name="delete_category">Delete category</string>
+    <string name="total_income">Total income</string>
+    <string name="total_expense_in_category"><![CDATA[Total expenses in <b>%s</b>]]></string>
+    <string name="total_income_in_category"><![CDATA[Total income in <b>%s</b>]]></string>
+    <string name="no_transactions_in_category_title">No transactions yet</string>
+    <string name="no_transactions_in_category_subtitle">No transactions have been added for this category yet.</string>
+    <plurals name="x_transactions">
+        <item quantity="one">%d transaction</item>
+        <item quantity="other">%d transactions</item>
+    </plurals>
+    <string name="success_category_created">Category created successfully</string>
+    <string name="failed_category_creation">Unable to create the category. Please try again.</string>
+    <string name="success_category_updated">Category updated successfully</string>
+    <string name="failed_category_update">Unable to update the category. Please try again.</string>
+    <string name="fetching_transaction_for_category">Loading transactions for %s…</string>
+    <string name="error_loading_transactions_for_category">Unable to load transactions for %s. Please try again.</string>
+    <string name="no_categories_found">No matching categories found</string>
+    <string name="search_categories">Search categories…</string>
+    <string name="category_delete_success">Category deleted successfully</string>
+    <string name="category_delete_error">Unable to delete the category. Please try again.</string>
+    <string name="delete_category_sheet_title">Delete category?</string>
+    <string name="delete_category_sheet_subtitle"><![CDATA[Are you sure you want to delete this category?<br/><br/><b>Linked transactions will become uncategorized.</b> Your transaction history will not be deleted.<br/><br/><b>This action cannot be undone.</b>]]></string>
+
+    <string name="no_matching_item_found">No matching items found</string>
+
+    <!-- payment methods -->
+    <string name="payment_method">Payment method</string>
+    <string name="payment_methods">Payment methods</string>
+    <string name="payment_method_types">Payment method types</string>
+    <string name="add_payment_method">Add payment method</string>
+    <string name="edit_payment_method">Edit payment method</string>
+    <string name="cash_payment_method_helper">No additional details are required for cash payments.</string>
+    <string name="card_holder_name">Cardholder name</string>
+    <string name="card_nickname_empty_error">Please enter a card nickname.</string>
+    <string name="enter_card_holder_name">Cardholder name</string>
+    <string name="card_last_4_digits">Last 4 digits</string>
+    <string name="card_number_empty_error">Please enter the last 4 digits of the card.</string>
+    <string name="enter_card_last_4_digits">Last 4 digits</string>
+    <string name="card_number_invalid_error">Please enter exactly 4 digits.</string>
+    <string name="bank_account_name">Account name</string>
+    <string name="enter_bank_account_name_empty_error">Please enter an account name.</string>
+    <string name="enter_bank_account_number_invalid_error">Please enter exactly 6 digits.</string>
+    <string name="enter_bank_account_name">Account name</string>
+    <string name="bank_account_last_6_digits">Last 6 digits of account number</string>
+    <string name="bank_account_last_6_digits_empty_error">Please enter the last 6 digits of the account number.</string>
+    <string name="enter_bank_account_last_6_digits">Last 6 digits</string>
+    <string name="upi_provider_name">UPI app name (e.g., Google Pay)</string>
+    <string name="upi_provider_empty_error">Please enter the UPI app name.</string>
+    <string name="enter_upi_provider_name">UPI app name</string>
+    <string name="upi_id">UPI ID</string>
+    <string name="upi_id_empty_error">Please enter a UPI ID.</string>
+    <string name="enter_upi_id">UPI ID</string>
+    <string name="wallet_provider_name">Wallet app name (e.g., Paytm)</string>
+    <string name="wallet_provider_empty_error">Please enter the wallet app name.</string>
+    <string name="enter_wallet_provider_name">Wallet app name</string>
+    <string name="loading_payment_methods_title">Loading payment methods…</string>
+    <string name="loading_payment_methods_subtitle">Please wait a moment.</string>
+    <string name="error_loading_payment_methods_title">Unable to load payment methods</string>
+    <string name="error_loading_payment_methods_subtitle">We couldn\'t load your payment methods. Please try again.</string>
+    <string name="empty_payment_methods_title">No payment methods yet</string>
+    <string name="empty_payment_methods_subtitle">Add a payment method to start tracking your expenses.</string>
+    <string name="loading_payment_method_title">Loading payment method details…</string>
+    <string name="loading_payment_method_subtitle">Please wait a moment.</string>
+    <string name="error_loading_payment_method_title">Unable to load payment method details</string>
+    <string name="payment_method_deleted_success">Payment method deleted successfully</string>
+    <string name="payment_method_deleted_failure">Unable to delete the payment method. Please try again.</string>
+    <string name="payment_method_detail_failed">Unable to load payment method details. Please try again.</string>
+    <string name="payment_method_creation_success">Payment method created successfully</string>
+    <string name="payment_method_creation_failed">Unable to create the payment method. Please try again.</string>
+    <string name="payment_method_update_success">Payment method updated successfully</string>
+    <string name="payment_method_update_failed">Unable to update the payment method. Please try again.</string>
+    <string name="credit_card_number_display_value">•••• •••• •••• %s</string>
+    <string name="credit_card_empty_suffix">••••</string>
+    <string name="bank_account_number_display_value">A/C •••••• %s</string>
+    <string name="bank_account_number_empty_suffix">••••••</string>
+    <string name="delete_payment_method_sheet_title">Delete payment method?</string>
+    <string name="delete_payment_method_sheet_subtitle"><![CDATA[Are you sure you want to delete this payment method?<br/><br/><b>Transactions linked to it will lose their payment method details.</b><br/><br/><b>This action cannot be undone.</b>]]></string>
+
+    <!-- profile -->
+    <string name="profile">Profile</string>
+    <string name="account">Account</string>
+    <string name="change_password_title">Change Password</string>
+    <string name="change_password_subtitle">Enter your current password and choose a new secure password.</string>
+    <string name="current_password">Current password</string>
+    <string name="new_password">New password</string>
+    <string name="confirm_new_password">Confirm new password</string>
+    <string name="update_password">Update Password</string>
+    <string name="password_updated_success">Password updated successfully</string>
+    <string name="password_updated_failed">Failed to update password</string>
+    <string name="enter_all_fields">Please fill in all password fields</string>
+    <string name="preference">Preference</string>
+    <string name="smart_features">Smart Features</string>
+    <string name="appearance">Appearance</string>
+    <string name="security">Security</string>
+    <string name="app_lock">App Lock</string>
+    <string name="app_lock_description">Require a PIN or biometric authentication to open the app</string>
+    <string name="auto_lock">Auto Lock</string>
+    <string name="select_auto_lock_time">Select auto-lock duration</string>
+    <string name="help_and_support">Help &amp; Support</string>
+    <string name="about_trackit">About TrackIt</string>
+    <string name="logout">Logout</string>
+
+    <!-- preference / financial settings -->
+    <string name="currency">Currency</string>
+    <string name="home_screen">Home Screen</string>
+    <string name="default_transaction_type">Default Transaction Type</string>
+    <string name="default_category">Default Category</string>
+    <string name="default_payment_method">Default Payment Method</string>
+    <string name="date_format">Date Format</string>
+
+    <!-- transactions -->
+    <string name="loading_transaction_details_title">Loading transaction details…</string>
+    <string name="loading_transaction_details_subtitle">Please wait a moment.</string>
+    <string name="error_loading_transaction_details_title">Unable to load transaction details</string>
+    <string name="transaction_details">Transaction details</string>
+    <string name="edit_transaction">Edit transaction</string>
+    <string name="update_transaction">Update transaction</string>
+    <string name="select_category">Select a category</string>
+    <string name="select_payment_method">Select a payment method</string>
+    <string name="delete_transaction_title">Delete transaction?</string>
+    <string name="delete_transaction_confirmation_message"><![CDATA[Are you sure you want to delete this transaction?<br/><br/><b>This action cannot be undone.</b>]]></string>
+    <string name="merchant_name">Merchant name</string>
+    <string name="merchant_or_payee_name">Merchant or payee name</string>
+    <string name="details_optional">Notes (optional)</string>
+    <string name="details_placeholder">Add notes or details</string>
+    <string name="add_transaction">Add transaction</string>
+    <string name="loading_transactions_title">Loading transactions…</string>
+    <string name="loading_transactions_subtitle">Please wait a moment.</string>
+    <string name="error_loading_transactions_title">Unable to load transactions</string>
+    <string name="error_loading_transactions_subtitle">We couldn\'t load your transactions. Please try again.</string>
+    <string name="error_filter_date_invalid">The start date cannot be after the end date.</string>
+    <string name="error_filter_amount_invalid">The minimum amount cannot exceed the maximum amount.</string>
+    <string name="transaction_creation_success">Transaction created successfully</string>
+    <string name="transaction_creation_failed">Unable to create the transaction. Please try again.</string>
+    <string name="transaction_update_success">Transaction updated successfully</string>
+    <string name="transaction_update_failed">Unable to update the transaction. Please try again.</string>
+    <string name="transaction_delete_success">Transaction deleted successfully</string>
+    <string name="transaction_delete_failed">Unable to delete the transaction. Please try again.</string>
+    <string name="error_transaction_load">Unable to load the transaction. Please try again.</string>
+    <string name="loading_transaction_meta">Loading…</string>
+    <string name="error_transaction_meta_to_create">Unable to load necessary data to create transaction.</string>
+    <string name="error_transaction_meta_to_update">Unable to load necessary data to update transaction.</string>
+    <string name="no_transaction_found">Transaction not found.</string>
+
+    <!-- Insight -->
+    <string name="insight">Insights</string>
+    <string name="total_expense">Total expenses</string>
+    <string name="empty_expense_data">No expenses recorded for this period yet.</string>
+    <string name="top_categories">Top categories</string>
+    <string name="empty_category_data">No categories were used during this period.</string>
+    <string name="cash_flow">Cash flow</string>
+    <string name="empty_cash_flow_data">No cash flow data available for this period.</string>
+    <string name="top_spending">Top spending</string>
+    <string name="key_points">Key points</string>
+    <string name="weekly_spending_more_text"><![CDATA[You spent <b>%1$.2f%%</b> more than last week]]></string>
+    <string name="weekly_spending_less_text"><![CDATA[You spent <b>%1$.2f%%</b> less than last week]]></string>
+    <string name="monthly_spending_more_text"><![CDATA[You spent <b>%1$.2f%%</b> more than last month]]></string>
+    <string name="monthly_spending_less_text"><![CDATA[You spent <b>%1$.2f%%</b> less than last month]]></string>
+    <string name="yearly_spending_more_text"><![CDATA[You spent <b>%1$.2f%%</b> more than last year]]></string>
+    <string name="yearly_spending_less_text"><![CDATA[You spent <b>%1$.2f%%</b> less than last year]]></string>
+    <string name="previous_period">Previous period</string>
+    <string name="next_period">Next period</string>
+    <string name="loading_insight_data_title">Loading insights…</string>
+    <string name="loading_insight_data_subtitle">Please wait a moment.</string>
+    <string name="error_loading_insight_data_title">Unable to load insights</string>
+    <string name="error_loading_insight_data_subtitle">We couldn\'t load your insights. Please try again.</string>
+
+    <!-- Tags -->
+    <string name="tags">Tags</string>
+    <string name="all_tags">All tags</string>
+    <string name="error_empty_tag">Please enter a tag name.</string>
+    <string name="create_new_tag">Create new tag</string>
+    <string name="fetching_tags_title">Loading tags…</string>
+    <string name="fetching_tags_subtitle">Please wait a moment.</string>
+    <string name="error_loading_tags_title">Unable to load tags</string>
+    <string name="error_loading_tags_subtitle">We couldn\'t load your tags. Please try again.</string>
+    <string name="empty_tags_title">No tags yet</string>
+    <string name="empty_tags_subtitle">Create tags to organize your transactions and filter them easily.</string>
+    <string name="no_tags_found">No matching tags found</string>
+    <string name="search_tags">Search tags…</string>
+    <string name="enter_tag_name_placeholder">Tag name</string>
+    <string name="tag_created_success">Tag created successfully</string>
+    <string name="tag_created_failed">Unable to create the tag. Please try again.</string>
+    <string name="tag_deleted_success">Tag deleted successfully</string>
+    <string name="tag_deleted_failed">Unable to delete the tag. Please try again.</string>
+    <string name="tag_updated_success">Tag updated successfully</string>
+    <string name="tag_updated_failed">Unable to update the tag. Please try again.</string>
+    <string name="edit_tag">Edit tag</string>
+    <string name="delete_tag_sheet_title">Delete tag?</string>
+    <string name="delete_tag_sheet_subtitle"><![CDATA[Are you sure you want to delete this tag?<br/><br/><b>This action cannot be undone.</b>]]></string>
+
+    <!-- Budget -->
+    <string name="budget">Budget</string>
+    <string name="budgets">Budgets</string>
+    <string name="create_budget">Create budget</string>
+    <string name="update_budget">Update budget</string>
+    <string name="budget_name">Budget name</string>
+    <string name="budget_amount">Budget amount</string>
+    <string name="budget_start_date">Start date</string>
+    <string name="budget_end_date">End date</string>
+    <string name="budget_name_placeholder">Budget name</string>
+    <string name="budget_amount_placeholder">Amount</string>
+    <string name="text_all_expenses">All expenses</string>
+    <string name="text_of">of</string>
+    <string name="text_budget_metadata_load_failed">Unable to load necessary data for budget.</string>
+    <string name="text_budget_created_successfully">Budget created successfully</string>
+    <string name="text_budget_updated_successfully">Budget updated successfully</string>
+    <string name="text_budget_deleted_successfully">Budget deleted successfully</string>
+    <string name="text_budget_creation_failed">Unable to create budget. Please try again.</string>
+    <string name="text_budget_update_failed">Unable to update budget. Please try again.</string>
+    <string name="text_budget_delete_failed">Unable to delete budget. Please try again.</string>
+    <string name="err_budget_name_cannot_empty">Please enter a budget name.</string>
+    <string name="err_budget_amount_cannot_empty">Please enter a budget amount.</string>
+    <string name="err_budget_amount_invalid">Budget amount must be greater than 0.</string>
+    <string name="err_budget_start_date_invalid">Please select a start date.</string>
+    <string name="err_budget_end_date_invalid">Please select an end date.</string>
+    <string name="err_budget_failed_to_load">Unable to load budget details. Please try again.</string>
+    <string name="delete_budget_sheet_title">Delete budget?</string>
+    <string name="delete_budget_sheet_subtitle"><![CDATA[Are you sure you want to delete this budget?<br/><br/><b>Linked transactions will become uncategorized.</b> Your transaction history will not be deleted.<br/><br/><b>This action cannot be undone.</b>]]></string>
+
+    <string name="loading_budgets_title">Loading budgets…</string>
+    <string name="loading_budgets_subtitle">Please wait a moment.</string>
+    <string name="error_loading_budgets_title">Unable to load budgets</string>
+    <string name="error_loading_budgets_subtitle">We couldn\'t load your budgets. Please try again.</string>
+    <string name="empty_budgets_title">No budgets yet</string>
+    <string name="empty_budgets_subtitle">Create budgets to set spending limits and stay on top of your expenses.</string>
+    <string name="active_budgets">Active Budgets</string>
+    <string name="upcoming_budgets">Upcoming Budgets</string>
+    <string name="previous_budgets">Previous Budgets</string>
+
+    <!-- Settings -->
+    <string name="settings_language">Language</string>
+    <string name="settings_currency">Currency</string>
+    <string name="settings_date_format">Date format</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_system">System</string>
+
+    <!-- connectivity & error strings -->
+    <string name="net_no_internet">No internet connection. Check your network and try again.</string>
+    <string name="net_connection_unstable">Connection is unstable…</string>
+    <string name="net_back_online">Back online</string>
+    <string name="error_request_timed_out">The request timed out. Please try again.</string>
+    <string name="error_server_unreachable">We couldn\'t connect to the server. Please try again later.</string>
+    <string name="error_session_expired">Session expired</string>
+    <string name="error_access_denied">Access denied</string>
+    <string name="error_resource_not_found">Resource not found</string>
+    <string name="error_too_many_requests">Too many requests</string>
+    <string name="error_client_error">Something went wrong with the request</string>
+    <string name="error_server_error">Server error (%1$d)</string>
+    <string name="error_data_error">We couldn\'t process the data</string>
+    <string name="error_unexpected_error">Something went wrong</string>
+    <string name="error_default_unexpected_message">Something went wrong. Please try again.</string>
+    <string name="error_hint_check_connection">Check your Wi-Fi or mobile data and try again.</string>
+    <string name="error_hint_check_signal">Check your signal strength and try again.</string>
+    <string name="error_hint_server_unreachable">We\'re having trouble connecting. Please try again in a moment.</string>
+    <string name="error_hint_login_again">Please sign in again to continue.</string>
+    <string name="error_hint_wait_moment">Please wait a moment before trying again.</string>
+    <string name="error_hint_check_inputs">Please double-check your inputs and try again.</string>
+    <string name="error_hint_contact_support">If the problem continues, please contact support.</string>
+    <string name="error_hint_update_app">Try updating the app and try again.</string>
+    <string name="error_hint_try_again">Please try again.</string>
+
+    <!-- Currencies -->
+    <string name="currency_usd_symbol">$</string>
+    <string name="currency_euro_symbol">€</string>
+    <string name="currency_gbp_symbol">£</string>
+    <string name="currency_jpy_symbol">¥</string>
+    <string name="currency_inr_symbol">₹</string>
+
+    <!-- Timezones -->
+    <string name="timezone_utc">Coordinated Universal Time (UTC)</string>
+    <string name="timezone_est">Eastern Standard Time (EST)</string>
+    <string name="timezone_cst">Central Standard Time (CST)</string>
+    <string name="timezone_mst">Mountain Standard Time (MST)</string>
+    <string name="timezone_pst">Pacific Standard Time (PST)</string>
+    <string name="timezone_gmt">Greenwich Mean Time (GMT)</string>
+    <string name="timezone_cet">Central European Time (CET)</string>
+    <string name="timezone_jst">Japan Standard Time (JST)</string>
+    <string name="timezone_ist">India Standard Time (IST)</string>
+
+    <string name="timezone_est_offset">-05:00</string>
+    <string name="timezone_cst_offset">-06:00</string>
+    <string name="timezone_mst_offset">-07:00</string>
+    <string name="timezone_pst_offset">-08:00</string>
+    <string name="timezone_gmt_offset">+00:00</string>
+    <string name="timezone_cet_offset">+01:00</string>
+    <string name="timezone_jst_offset">+09:00</string>
+    <string name="timezone_ist_offset">+05:30</string>
+
+    <!-- Languages -->
+    <string name="language_english">English</string>
+    <string name="language_spanish">Spanish</string>
+    <string name="language_french">French</string>
+    <string name="language_german">German</string>
+    <string name="language_chinese">Chinese</string>
+    <string name="language_japanese">Japanese</string>
+    <string name="language_hindi">Hindi</string>
+
+    <!-- Date Formats -->
+    <string name="date_format_dd_mm_yyyy">dd/MM/yyyy</string>
+    <string name="date_format_mm_dd_yyyy">MM/dd/yyyy</string>
+    <string name="date_format_yyyy_mm_dd">yyyy/MM/dd</string>
+    <string name="date_format_dd_mmm_yyyy">dd MMM yyyy</string>
+    <string name="date_format_mmm_dd_comma_yyyy">MMM dd, yyyy</string>
+
+    <string name="exit_application_title">Exit TrackIt?</string>
+    <string name="exit_application_subtitle"><![CDATA[Are you sure you want to close TrackIt?]]></string>
+
+    <string name="failed_to_load_data">Failed to load data</string>
+    <string name="preference_updated_successfully">Preference updated successfully</string>
+    <string name="failed_to_update_preference">Unable to update preference. Please try again.</string>
+
+    <!-- Help & Support -->
+    <string name="help_and_support_title">Help &amp; Support</string>
+    <string name="faqs_title">FAQs</string>
+    <string name="faqs_subtitle">Find answers to common questions</string>
+    <string name="contact_support_title">Contact Support</string>
+    <string name="contact_support_subtitle">Get in touch with our team</string>
+    <string name="report_problem_title">Report a Problem</string>
+    <string name="report_problem_subtitle">Let us know if something isn\'t working</string>
+    <string name="suggest_feature_title">Suggest a Feature</string>
+    <string name="suggest_feature_subtitle">Share your ideas with us</string>
+    <string name="rate_app_title">Rate the App</string>
+    <string name="rate_app_subtitle">Enjoying TrackIt? Leave us a rating.</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="terms_of_service">Terms of Service</string>
+
+    <!-- About TrackIt -->
+    <string name="about_overview_content">TrackIt is a modern, feature-rich personal finance management application designed to help you track expenses, manage budgets, organize transactions with custom categories and tags, and gain actionable financial insights.</string>
+    <string name="about_visit_website">Visit Website</string>
+    <string name="about_visit_website_subtitle">Explore the project repository and latest updates</string>
+    <string name="about_privacy_policy_subtitle">Read our privacy commitment</string>
+    <string name="about_terms_of_service_subtitle">Review our terms and conditions</string>
+    <string name="about_share_app">Share App</string>
+    <string name="about_share_app_subtitle">Share TrackIt with friends and family</string>
+    <string name="about_developer_title">Developed with ❤️ by Paras Jain</string>
+
+    <!-- FAQ -->
+    <string name="faq_title">Frequently Asked Questions</string>
+    <string name="faq_search_placeholder">Search questions…</string>
+    <string name="faq_empty_title">No matching questions found</string>
+    <string name="faq_empty_subtitle">Try searching with different keywords or selecting another category.</string>
+
+    <!-- FAQ Categories -->
+    <string name="faq_category_all">All</string>
+    <string name="faq_category_general">General</string>
+    <string name="faq_category_transactions">Transactions</string>
+    <string name="faq_category_budgets">Budgets &amp; Goals</string>
+    <string name="faq_category_account">Account &amp; Security</string>
+
+    <!-- FAQ Questions &amp; Answers -->
+    <string name="faq_q_what_is_trackit">What is TrackIt?</string>
+    <string name="faq_a_what_is_trackit">TrackIt helps you track expenses, manage budgets, organize transactions, and understand your spending habits.</string>
+
+    <string name="faq_q_is_trackit_free">Is TrackIt free to use?</string>
+    <string name="faq_a_is_trackit_free">Yes. TrackIt includes expense tracking, category management, budget creation, and spending reports at no cost.</string>
+
+    <string name="faq_q_add_transaction">How do I add a new transaction?</string>
+    <string name="faq_a_add_transaction">Tap the plus (+) button on the home or Transactions screen. Enter the amount, choose Expense or Income, select a category and payment method, then tap Save.</string>
+
+    <string name="faq_q_edit_delete_transaction">How can I edit or delete a transaction?</string>
+    <string name="faq_a_edit_delete_transaction">Tap on any transaction in the list to open its details screen. Use the Edit or Delete buttons in the top bar to update or remove it.</string>
+
+    <string name="faq_q_filter_transactions">How do I filter my transactions?</string>
+    <string name="faq_a_filter_transactions">On the Transactions tab, tap the filter icon. You can filter transactions by date range, amount range, categories, payment methods, or custom tags.</string>
+
+    <string name="faq_q_create_budget">How do budgets work in TrackIt?</string>
+    <string name="faq_a_create_budget">Navigate to Account > Budgets and tap Create Budget. You can set up spending limits for specific categories or overall expenses on a monthly or custom timeline.</string>
+
+    <string name="faq_q_custom_categories">Can I create custom categories and tags?</string>
+    <string name="faq_a_custom_categories">Yes. Go to Account > Categories or Account > Tags to create categories and tags for organizing your transactions.</string>
+
+    <string name="faq_q_data_security">Is my financial data secure?</string>
+    <string name="faq_a_data_security">TrackIt is designed to protect your financial data. You can also enable App Lock with PIN or biometric authentication in Account > Security.</string>
+
+    <string name="faq_q_change_currency">How do I change my currency or date format?</string>
+    <string name="faq_a_change_currency">Go to Account > Preferences to change your default currency, date format, number format, or default payment method.</string>
+
+    <string name="faq_q_dark_mode">Does TrackIt support dark mode?</string>
+    <string name="faq_a_dark_mode">Yes. Go to Account > Appearance to choose Light, Dark, or System Default.</string>
+
+    <string name="unlock_trackit">Unlock TrackIt</string>
+    <string name="device_auth_failed">Authentication failed. Please try again.</string>
+    <string name="device_lock_verification">Device Lock Verification</string>
+    <string name="device_lock_subtitle">Authenticate using your device lock or biometric</string>
+    <string name="no_device_screen_lock">No device screen lock is set up on this device.</string>
+    <string name="no_activity_found">No activity found.</string>
+    <string name="device_authentication">Device Authentication</string>
+    <string name="device_authentication_description">Uses your phone\'s screen lock (PIN, Pattern, Password, Fingerprint, or Face) managed by Android.</string>
+    <string name="test_device_lock">Test Device Lock</string>
+    <string name="device_lock_successful">Device lock verification successful</string>
+    <string name="logout_confirmation_title">Log out of TrackIt?</string>
+    <string name="logout_confirmation_subtitle"><![CDATA[Are you sure you want to log out? You will need to sign in again to access your account and data.]]></string>
+    <string name="app_is_locked">App is Locked</string>
+    <string name="please_authenticate_to_continue">Please authenticate to continue</string>
+    <string name="unlock">Unlock</string>
+
+    <string name="share_app_subject">TrackIt - Expense Tracker</string>
+    <string name="share_app_text">Check out TrackIt, the ultimate personal finance and expense tracking app! Download it now.</string>
+    <string name="share_app_chooser_title">Share TrackIt</string>
+
+</resources>
