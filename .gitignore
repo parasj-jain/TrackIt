@@ -20,3 +20,7 @@ app/build
 # Build outputs & APKs
 *.apk
 *.aab
+
+# Google Services
+google-services.json
+app/google-services.json
